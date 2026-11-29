@@ -1,5 +1,144 @@
 [
   {
+    "id": "kstone",
+    "name": "Kstone",
+    "github": "https://github.com/kstone-io/kstone",
+    "description": "Kubernetes 환경의 etcd 클러스터를 통합 관리, 모니터링, 백업 및 진단하는 플랫폼입니다.",
+    "longDescription": "etcd 클러스터의 상태를 시각화하고 분 단위 백업, 데이터 마이그레이션, 지능형 진단을 통해 쿠버네티스 저장소의 안정성을 높여주는 관리 플랫폼입니다.",
+    "category": "시스템·인프라",
+    "tags": [
+      "Kubernetes",
+      "etcd",
+      "모니터링",
+      "백업",
+      "클라우드"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "Apache-2.0",
+    "website": "https://github.com/kstone-io/kstone",
+    "featured": 9,
+    "added": "2026-11-29",
+    "addedAt": "2026-11-29T03:04:23.049Z",
+    "requirements": [
+      "Kubernetes",
+      "Helm"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "Helm 설치",
+        "command": "helm install kstone charts/",
+        "note": "Helm을 통해 쿠버네티스 클러스터에 설치합니다."
+      }
+    ],
+    "usageSteps": [
+      "Helm 차트를 이용하여 쿠버네티스에 Kstone을 배포합니다.",
+      "대시보드에 접속하여 기존 etcd 클러스터를 등록합니다.",
+      "모니터링 지표를 확인하고 백업 및 진단 작업을 수행합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "",
+    "stars": 691,
+    "forks": 108,
+    "starsUpdatedAt": "2026-11-29"
+  },
+  {
+    "id": "borgwarehouse",
+    "name": "BorgWarehouse",
+    "github": "https://github.com/Ravinou/borgwarehouse",
+    "description": "BorgBackup 중앙 서버를 위한 빠르고 현대적인 웹 기반 관리 인터페이스(WebUI)입니다.",
+    "longDescription": "Docker를 통해 손쉽게 Self-hosting할 수 있으며, BorgBackup 리포지토리와 클라이언트를 시각적으로 관리하고 모니터링할 수 있는 대시보드입니다.",
+    "category": "시스템·인프라",
+    "tags": [
+      "BorgBackup",
+      "WebUI",
+      "Docker",
+      "백업",
+      "셀프호스팅"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "AGPL-3.0",
+    "website": "https://borgwarehouse.com",
+    "featured": 9,
+    "added": "2026-11-29",
+    "addedAt": "2026-11-29T03:04:23.049Z",
+    "requirements": [
+      "Docker",
+      "Docker Compose"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "자동 설치 스크립트",
+        "command": "curl -fsSL https://raw.githubusercontent.com/Ravinou/borgwarehouse/main/docker/install.sh | bash",
+        "note": "Docker 환경에 자동으로 설치합니다."
+      }
+    ],
+    "usageSteps": [
+      "설치 스크립트를 실행하여 도커 컨테이너를 구성합니다.",
+      "웹 브라우저로 대시보드에 접속합니다.",
+      "BorgBackup 클라이언트 키와 리포지토리를 등록하여 백업 상태를 관리합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "",
+    "stars": 688,
+    "forks": 40,
+    "starsUpdatedAt": "2026-11-29"
+  },
+  {
+    "id": "openclaw-backup",
+    "name": "OpenClaw Backup",
+    "github": "https://github.com/LeoYeAI/openclaw-backup",
+    "description": "OpenClaw 인스턴스의 워크스페이스, 크리덴셜, 스킬, 에이전트 기록을 원클릭으로 백업 및 복원하는 도구입니다.",
+    "longDescription": "재설정 과정 없이 새로운 OpenClaw 인스턴스로 마이그레이션할 수 있도록 모든 설정과 에이전트 세션 기록을 단일 아카이브로 묶어주는 백업 유틸리티입니다.",
+    "category": "업무 자동화",
+    "tags": [
+      "AI 에이전트",
+      "백업",
+      "마이그레이션",
+      "OpenClaw",
+      "자동화"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "MIT",
+    "website": "https://myclaw.ai",
+    "featured": 9,
+    "added": "2026-11-29",
+    "addedAt": "2026-11-29T03:04:23.049Z",
+    "requirements": [
+      "bash"
+    ],
+    "supportedAgents": [
+      "OpenClaw"
+    ],
+    "install": [],
+    "usageSteps": [
+      "OpenClaw 에이전트에게 백업 실행 명령을 전달합니다.",
+      "생성된 백업 아카이브 파일을 안전한 장소에 보관합니다.",
+      "새로운 인스턴스에서 복원 명령어를 통해 상태를 복구합니다."
+    ],
+    "examplePrompt": "내 OpenClaw 인스턴스의 워크스페이스와 스킬을 포함해서 전체 백업을 생성해 줘.",
+    "usageNote": "OpenClaw 환경 전용 백업 도구입니다.",
+    "stars": 665,
+    "forks": 120,
+    "starsUpdatedAt": "2026-11-29"
+  },
+  {
     "id": "translate-book",
     "name": "Rainman Translate Book",
     "github": "https://github.com/deusyu/translate-book",
