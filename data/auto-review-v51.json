@@ -1,72 +1,79 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:06:52.786Z",
+  "updatedAt": "2026-12-01T07:07:02.873Z",
   "items": [
     {
-      "id": "companyos",
-      "name": "CompanyOS",
-      "github": "https://github.com/kortix-ai/CompanyOS",
+      "id": "spacetimedb",
+      "name": "SpacetimeDB",
+      "github": "https://github.com/clockworklabs/SpacetimeDB",
       "license": "확인 필요",
       "status": "pending_review",
       "reasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.502Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
-        "id": "companyos",
-        "name": "CompanyOS",
-        "github": "https://github.com/kortix-ai/CompanyOS",
-        "description": "AI 네이티브 기업을 위한 오픈소스 운영체제",
-        "longDescription": "다양한 데이터 소스를 연결하고 AI 에이전트를 오케스트레이션할 수 있는 오픈소스 워크스페이스입니다. Git 레포지토리 기반으로 에이전트의 메모리와 커넥터를 직접 관리하며 원하는 LLM을 선택하여 자체 호스팅할 수 있습니다.",
-        "category": "AI 에이전트",
+        "id": "spacetimedb",
+        "name": "SpacetimeDB",
+        "github": "https://github.com/clockworklabs/SpacetimeDB",
+        "description": "애플리케이션 로직을 업로드하여 실시간 동기화를 지원하는 관계형 데이터베이스 서버",
+        "longDescription": "SpacetimeDB는 데이터베이스 자체가 서버 역할을 하여 별도의 중간 서버 없이 클라이언트가 직접 연결할 수 있는 관계형 데이터베이스입니다. 멀티플레이어 게임이나 실시간 협업 도구 등 반응형 애플리케이션 구축에 적합합니다.",
+        "category": "데이터베이스",
         "tags": [
-          "AI 에이전트",
-          "오케스트레이션",
-          "오픈소스"
+          "데이터베이스",
+          "Rust",
+          "실시간"
         ],
         "platforms": [
-          "Web",
-          "Linux",
           "macOS",
+          "Linux",
           "Windows"
         ],
         "free": true,
         "openSource": false,
         "license": "확인 필요",
-        "website": "https://kortix.com",
+        "website": "https://spacetimedb.com",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "레포지토리를 클론합니다.",
-          "환경 변수를 설정합니다.",
-          "Docker를 통해 서비스를 실행합니다."
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "curl"
         ],
-        "examplePrompt": "지금 연결된 모든 데이터베이스를 스캔하여 주요 지표를 요약해 줘.",
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "macOS / Linux 설치",
+            "command": "curl -sSf https://install.spacetimedb.com | sh",
+            "note": "macOS 및 Linux 환경에서 스크립트를 통해 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "설치 스크립트를 실행하여 SpacetimeDB를 설치합니다.",
+          "spacetime login 명령어로 GitHub 계정을 연동합니다.",
+          "spacetime dev --template chat-r 명령어로 개발을 시작합니다."
+        ],
+        "examplePrompt": "",
         "usageNote": "",
-        "stars": 20835,
-        "forks": 3482,
+        "stars": 25577,
+        "forks": 1131,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:42.653Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:52.472Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:44.714Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:56.125Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -76,7 +83,7 @@
         "notes": []
       },
       "recheckAttempts": 1,
-      "recheckedAt": "2026-12-01T06:06:49.896Z"
+      "recheckedAt": "2026-12-01T07:07:00.172Z"
     },
     {
       "id": "windmill",
@@ -88,19 +95,19 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "windmill",
         "name": "Windmill",
         "github": "https://github.com/windmill-labs/windmill",
-        "description": "스크립트와 AI 에이전트로 워크플로우와 내부 앱을 구축하는 코드 중심 플랫폼입니다.",
-        "longDescription": "Airflow와 Temporal의 대안으로 설계된 고성능 자체 호스팅 워크플로우 오케스트레이터입니다. Python, TypeScript, Rust 등으로 복잡한 자동화 작업을 작성하고 비즈니스 팀은 AI를 활용해 쉽게 활용할 수 있습니다.",
+        "description": "워크플로우, 내부 앱, AI 에이전트를 코드로 빌드하고 오케스트레이션하는 오픈소스 플랫폼입니다.",
+        "longDescription": "Windmill은 복잡한 워크플로우와 내부 도구를 고성능으로 실행할 수 있는 코드 중심의 오픈소스 플랫폼입니다. 다양한 언어로 스크립트를 작성하고 공유 가능한 UI, API, 크론 잡, AI 에이전트로 손쉽게 전환할 수 있습니다.",
         "category": "업무 자동화",
         "tags": [
-          "워크플로우",
           "업무 자동화",
-          "백엔드"
+          "워크플로우",
+          "AI 에이전트"
         ],
         "platforms": [
           "Web",
@@ -114,23 +121,16 @@
         "website": "https://windmill.dev",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [
-          "Docker",
-          "PostgreSQL"
+          "Docker"
         ],
         "supportedAgents": [],
-        "install": [
-          {
-            "title": "Docker 실행",
-            "command": "docker run -p 8000:80 -p 8001:8001 ghcr.io/windmill-labs/windmill:main",
-            "note": "Windmill을 로컬에 빠르게 실행합니다."
-          }
-        ],
+        "install": [],
         "usageSteps": [
-          "Docker를 통해 Windmill을 실행합니다.",
-          "웹 대시보드에 접속하여 새 스크립트 또는 워크플로우를 생성합니다.",
-          "Python이나 TypeScript로 로직을 작성하고 실행 트리거를 설정합니다."
+          "Windmill 공식 문서를 참고하여 Docker 등을 통해 인스턴스를 실행합니다.",
+          "웹 대시보드에 접속하여 스크립트나 워크플로우를 작성합니다.",
+          "원하는 언어로 비즈니스 로직을 구현하고 Git과 동기화합니다."
         ],
         "examplePrompt": "",
         "usageNote": "",
@@ -138,20 +138,20 @@
         "forks": 1180,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:42.858Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:52.730Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:45.211Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:56.429Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -161,7 +161,86 @@
         "notes": []
       },
       "recheckAttempts": 1,
-      "recheckedAt": "2026-12-01T06:06:50.610Z"
+      "recheckedAt": "2026-12-01T07:07:00.879Z"
+    },
+    {
+      "id": "companyos",
+      "name": "CompanyOS",
+      "github": "https://github.com/kortix-ai/CompanyOS",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "companyos",
+        "name": "CompanyOS",
+        "github": "https://github.com/kortix-ai/CompanyOS",
+        "description": "AI 네이티브 기업을 위한 오픈소스 에이전트 오케스트레이션 및 운영 체제",
+        "longDescription": "CompanyOS는 다양한 데이터 소스를 연결하고 여러 AI 에이전트를 협업시켜 업무를 자동화하는 오픈소스 플랫폼입니다. 모든 에이전트의 스킬, 메모리, 설정이 사용자가 소유한 단일 Git 저장소에 안전하게 관리됩니다.",
+        "category": "AI 에이전트",
+        "tags": [
+          "AI에이전트",
+          "오케스트레이션",
+          "TypeScript"
+        ],
+        "platforms": [
+          "Web",
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://kortix.com",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "Git",
+          "Node.js"
+        ],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "저장소를 클론하고 필요한 환경 설정을 완료합니다.",
+          "데이터 소스와 연동할 에이전트 및 스킬을 구성합니다.",
+          "스케줄러나 웹훅을 통해 에이전트 작업을 실행하고 관리합니다."
+        ],
+        "examplePrompt": "연결된 모든 데이터 소스를 분석하여 주간 리포트 초안을 작성해줘.",
+        "usageNote": "",
+        "stars": 20835,
+        "forks": 3482,
+        "starsUpdatedAt": "2026-12-01"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:52.960Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:56.731Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      },
+      "recheckAttempts": 1,
+      "recheckedAt": "2026-12-01T07:07:01.510Z"
     },
     {
       "id": "tinycast",
@@ -173,19 +252,19 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "tinycast",
         "name": "Tinycast",
         "github": "https://github.com/abue-ammar/tinycast",
-        "description": "생산성 향상을 위해 빠르고 가볍게 제작된 네이티브 macOS용 앱 런처입니다.",
-        "longDescription": "빠른 검색과 앱 실행, 클립보드 관리, 창 제어 기능을 제공하는 가벼운 macOS 전용 메뉴바 앱입니다. Swift로 작성되어 시스템 리소스를 적게 소모합니다.",
+        "description": "생산성 향상을 위해 설계된 빠르고 가벼운 오픈소스 네이티브 macOS 앱 런처입니다.",
+        "longDescription": "Tinycast는 Swift와 AppKit으로 구현된 고성능 macOS 전용 런처로, 텔레메트리가 없으며 가벼운 동작을 제공합니다. 기존 Raycast 확장 프로그램을 그대로 실행할 수 있어 뛰어난 호환성을 자랑합니다.",
         "category": "생산성",
         "tags": [
           "macOS",
-          "앱런처",
-          "클립보드"
+          "앱 런처",
+          "생산성"
         ],
         "platforms": [
           "macOS"
@@ -196,37 +275,43 @@
         "website": "https://tinycast.dev",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [
-          "macOS"
+          "macOS 26 이상 (Apple Silicon)"
         ],
         "supportedAgents": [],
-        "install": [],
+        "install": [
+          {
+            "title": "Homebrew 설치",
+            "command": "brew install --cask tinycast",
+            "note": "Homebrew를 사용하여 간편하게 설치합니다."
+          }
+        ],
         "usageSteps": [
-          "릴리즈 페이지에서 앱을 다운로드합니다.",
-          "응용 프로그램 폴더로 이동 후 실행합니다.",
-          "단축키를 눌러 런처를 호출합니다."
+          "Homebrew 명령어를 사용하여 Tinycast를 설치합니다.",
+          "애플리케이션 폴더에서 Tinycast를 실행합니다.",
+          "단축키를 통해 런처를 호출하고 필요한 앱이나 확장을 실행합니다."
         ],
         "examplePrompt": "",
         "usageNote": "",
-        "stars": 10133,
+        "stars": 10136,
         "forks": 646,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:42.956Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:53.186Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:45.644Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:57.049Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -236,7 +321,155 @@
         "notes": []
       },
       "recheckAttempts": 1,
-      "recheckedAt": "2026-12-01T06:06:51.303Z"
+      "recheckedAt": "2026-12-01T07:07:02.194Z"
+    },
+    {
+      "id": "snow-shot",
+      "name": "Snow Shot",
+      "github": "https://github.com/mg-chao/snow-shot",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "snow-shot",
+        "name": "Snow Shot",
+        "github": "https://github.com/mg-chao/snow-shot",
+        "description": "스크린샷 캡처, 주석, 스크롤 캡처, OCR 및 화면 녹화를 지원하는 오픈소스 도구입니다.",
+        "longDescription": "Snow Shot은 Windows와 macOS를 모두 지원하는 강력한 화면 캡처 및 녹화 도구입니다. 영역 캡처, 스크롤 캡처, 주석 작성, 오프라인 OCR 및 화면 녹화 기능을 제공합니다.",
+        "category": "생산성",
+        "tags": [
+          "스크린샷",
+          "OCR",
+          "화면녹화"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://snowshot.top",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "GitHub Releases 페이지에서 운영체제에 맞는 설치 파일을 다운로드합니다.",
+          "프로그램을 실행하여 단축키로 화면 캡처나 녹화를 시작합니다.",
+          "필요에 따라 캡처한 이미지에 주석을 추가하거나 OCR 기능을 활용해 텍스트를 추출합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 7913,
+        "forks": 540,
+        "starsUpdatedAt": "2026-12-01"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:53.449Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:57.447Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      },
+      "recheckAttempts": 1,
+      "recheckedAt": "2026-12-01T07:07:02.873Z"
+    },
+    {
+      "id": "crossdesk",
+      "name": "Crossdesk",
+      "github": "https://github.com/kunkundi/crossdesk",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "crossdesk",
+        "name": "Crossdesk",
+        "github": "https://github.com/kunkundi/crossdesk",
+        "description": "Web 클라이언트 접속을 지원하는 가볍고 플랫폼 간 호환성이 뛰어난 원격 제어 소프트웨어입니다.",
+        "longDescription": "Crossdesk는 컴퓨터, 브라우저, 모바일 기기, 터미널 간의 원격 제어 및 스트리밍을 지원하는 오픈소스 솔루션입니다. 여러 대의 데스크톱을 한눈에 모니터링하고 제어할 수 있는 DeskHub 기능을 포함하고 있습니다.",
+        "category": "시스템·인프라",
+        "tags": [
+          "원격 데스크톱",
+          "WebRTC",
+          "C++",
+          "크로스플랫폼"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.crossdesk.cn",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "공식 다운로드 페이지에서 대상 기기에 맞는 설치 파일을 내려받습니다.",
+          "원격 제어할 호스트 기기와 제어할 클라이언트 기기에 각각 프로그램을 설정합니다.",
+          "웹 클라이언트나 전용 앱을 통해 원격 접속 및 관리를 수행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 9926,
+        "forks": 1075,
+        "starsUpdatedAt": "2026-12-01"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:53.711Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:57.753Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      }
     },
     {
       "id": "get-jobs",
@@ -248,18 +481,19 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "get-jobs",
         "name": "Get Jobs",
         "github": "https://github.com/loks666/get_jobs",
-        "description": "중요 구직 플랫폼의 이력서 자동 제출 및 채용 보조 스크립트",
-        "longDescription": "중국의 주요 구직 플랫폼에서 이력서를 자동으로 제출하고 구직 과정을 자동화하는 자바 기반 툴입니다. AI 분석 기능을 지원하여 구직 활동의 효율성을 높입니다.",
+        "description": "주요 구직 플랫폼의 이력서 자동 제출 및 AI 분석을 지원하는 취업 지원 도구입니다.",
+        "longDescription": "Get Jobs는 여러 채용 플랫폼에서 반복되는 구직 활동을 자동화해 주는 스크립트 기반 도구입니다. AI를 활용한 이력서 분석 및 맞춤형 지원 기능을 제공하여 구직 과정에서 소모되는 시간을 크게 줄여줍니다.",
         "category": "업무 자동화",
         "tags": [
+          "업무 자동화",
+          "AI",
           "구직",
-          "자동화",
           "Java"
         ],
         "platforms": [
@@ -273,7 +507,7 @@
         "website": "https://loks666.github.io/get_jobs/",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [
           "Java",
           "Spring Boot"
@@ -281,40 +515,38 @@
         "supportedAgents": [],
         "install": [],
         "usageSteps": [
-          "프로젝트를 클론하고 설정을 구성합니다.",
-          "이력서 정보와 구직 선호 조건을 입력합니다.",
-          "스크립트를 실행하여 자동 지원 프로세스를 시작합니다."
+          "저장소를 클론하고 프로젝트 환경을 설정합니다.",
+          "설정 파일에 구직 플랫폼 계정 정보 및 이력서 세부 정보를 입력합니다.",
+          "자동 지원 스크립트를 실행하여 구직 과정을 진행합니다."
         ],
         "examplePrompt": "",
-        "usageNote": "중국 구직 플랫폼 대상 자바 기반 자동화 툴입니다.",
-        "stars": 9965,
+        "usageNote": "",
+        "stars": 9967,
         "forks": 1131,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.063Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:53.951Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:46.070Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:57.970Z",
       "documentEvidence": {
-        "license": null,
+        "license": "MIT",
         "verifiedLicense": null,
-        "licenseSource": "unknown",
+        "licenseSource": "LICENSE header only, unverified",
         "freeClaim": "unknown",
         "freeSource": "README claim only — not verified entitlement",
         "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-01T06:06:52.005Z"
+      }
     },
     {
       "id": "app-store-compliance",
@@ -326,22 +558,22 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "app-store-compliance",
         "name": "App Store Compliance",
         "github": "https://github.com/mjmirza/app-store-compliance",
-        "description": "앱스토어 및 구글 플레이 리젝 방지 가이드 및 AI 에이전트 스킬",
-        "longDescription": "모바일 앱 심사 거절을 방지하기 위한 128가지 거절 패턴과 프라이버시 매니페스트 점검 기능을 제공합니다. 또한 EU AI Act 및 COPPA 등 117가지 규제 마감일을 추적하는 오픈소스 플레이북입니다.",
-        "category": "개발 도구",
+        "description": "앱스토어 및 구글 플레이 심사 거절 사유를 사전 진단하고 AI 코딩 에이전트를 지원하는 규정 플레이북입니다.",
+        "longDescription": "이 프로젝트는 모바일 앱 심사 과정에서 발생할 수 있는 128가지 이상의 거절 패턴과 규정 위반 요소를 미리 검사할 수 있는 가이드와 스크립트를 제공합니다. 주요 AI 코딩 도구와 연동하여 코드 작성 단계에서부터 컴플라이언스를 준수하도록 돕습니다.",
+        "category": "AI 평가",
         "tags": [
+          "모바일",
           "앱스토어",
           "컴플라이언스",
-          "모바일"
+          "AI 에이전트"
         ],
         "platforms": [
-          "Web",
           "macOS",
           "Linux",
           "Windows"
@@ -352,189 +584,48 @@
         "website": "https://mjmirza.github.io/app-store-compliance/",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
-        "requirements": [],
-        "supportedAgents": [
-          "Claude Code"
-        ],
-        "install": [],
-        "usageSteps": [
-          "저장소 문서를 참조하여 체크리스트를 확인합니다.",
-          "AI 코딩 에이전트에 관련 스킬을 연동합니다.",
-          "앱 배포 전 규정 준수 여부를 검사합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 9885,
-        "forks": 828,
-        "starsUpdatedAt": "2026-12-01"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.160Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "GitHub API status 403"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:46.582Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-01T06:06:52.786Z"
-    },
-    {
-      "id": "crossdesk",
-      "name": "Crossdesk",
-      "github": "https://github.com/kunkundi/crossdesk",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
-      "tool": {
-        "id": "crossdesk",
-        "name": "Crossdesk",
-        "github": "https://github.com/kunkundi/crossdesk",
-        "description": "Web 클라이언트 접근을 지원하는 가볍고 플랫폼 간 호환되는 원격 제어 데스크톱 소프트웨어입니다.",
-        "longDescription": "C++로 작성되었으며 WebRTC와 libdatachannel을 활용하여 별도의 복잡한 설정 없이 원격 제어 및 비디오 스트리밍을 지원하는 가벼운 원격 데스크톱 툴입니다.",
-        "category": "시스템·인프라",
-        "tags": [
-          "원격 데스크톱",
-          "WebRTC",
-          "C++",
-          "크로스플랫폼"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux",
-          "Web"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.crossdesk.cn",
-        "featured": 9,
-        "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [
-          "C++ 컴파일러"
+          "git",
+          "bash"
         ],
-        "supportedAgents": [],
-        "install": [],
+        "supportedAgents": [
+          "Claude Code",
+          "GitHub Copilot",
+          "Cursor"
+        ],
+        "install": [
+          {
+            "title": "플레이북 클론",
+            "command": "git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance",
+            "note": "로컬 환경에 플레이북 저장소를 클론합니다."
+          }
+        ],
         "usageSteps": [
-          "소프트웨어를 다운로드하거나 빌드합니다.",
-          "원격 접속할 기기의 연결 정보를 입력합니다.",
-          "원격 화면을 제어합니다."
+          "저장소를 로컬 환경에 클론합니다.",
+          "제공되는 스크립트를 실행하여 앱의 사전 검사를 수행합니다.",
+          "검출된 이슈를 확인하고 수정하여 심사 거절을 예방합니다."
         ],
-        "examplePrompt": "",
+        "examplePrompt": "현재 프로젝트의 코드베이스에서 앱스토어 심사 거절을 유발할 수 있는 요소를 검사해줘.",
         "usageNote": "",
-        "stars": 9872,
-        "forks": 1068,
+        "stars": 9896,
+        "forks": 833,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.262Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:54.157Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:47.084Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      }
-    },
-    {
-      "id": "snow-shot",
-      "name": "Snow Shot",
-      "github": "https://github.com/mg-chao/snow-shot",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
-      "tool": {
-        "id": "snow-shot",
-        "name": "Snow Shot",
-        "github": "https://github.com/mg-chao/snow-shot",
-        "description": "윈도우와 macOS를 지원하며 캡처 주석, 스크롤 캡처, 오프라인 OCR 기능을 제공하는 오픈소스 캡처 도구입니다.",
-        "longDescription": "이미지 주석 달기, 스크롤 긴 화면 캡처, 인터넷 연결이 필요 없는 오프라인 OCR, 화면에 이미지 고정 및 녹화 기능을 모두 갖춘 무료 오픈소스 툴입니다.",
-        "category": "생산성",
-        "tags": [
-          "스크린샷",
-          "OCR",
-          "C++",
-          "생산성"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://snowshot.top",
-        "featured": 9,
-        "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "공식 페이지에서 설치 파일을 다운로드합니다.",
-          "단축키를 이용해 화면 캡처 또는 녹화를 시작합니다.",
-          "필요에 따라 OCR 또는 주석 기능을 사용합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 7910,
-        "forks": 540,
-        "starsUpdatedAt": "2026-12-01"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.326Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "GitHub API status 403"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:47.621Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:58.200Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -554,25 +645,23 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "lightdash",
         "name": "Lightdash",
         "github": "https://github.com/lightdash/lightdash",
-        "description": "코드 수준의 속도로 분석을 수행할 수 있는 오픈소스 에이전틱 BI 및 데이터 분석 플랫폼입니다.",
-        "longDescription": "dbt 기반의 비즈니스 인텔리전스 툴로, 자연어를 SQL로 변환하고 슬랙 봇 연동을 통해 데이터와 대화할 수 있는 기능을 제공하는 자체 호스팅 가능한 분석 앱입니다.",
-        "category": "데이터 분석",
+        "description": "데이터 컨텍스트 계층을 기반으로 메트릭 정의와 AI 에이전트 분석을 지원하는 오픈소스 BI 플랫폼입니다.",
+        "longDescription": "Lightdash는 데이터 팀이 코드로 분석 업무를 관리할 수 있도록 돕는 에이전트 기반 비즈니스 인텔리전스(BI) 도구입니다. Git 기반의 버전 관리와 CI 워크플로우를 지원하며, 사용자가 자연어로 데이터를 질의할 수 있는 환경을 제공합니다.",
+        "category": "지식·검색",
         "tags": [
-          "BI",
+          "비즈니스 인텔리전스",
           "데이터 분석",
-          "SQL",
-          "TypeScript"
+          "TypeScript",
+          "SQL"
         ],
         "platforms": [
-          "Web",
-          "Linux",
-          "macOS"
+          "Web"
         ],
         "free": true,
         "openSource": false,
@@ -580,38 +669,37 @@
         "website": "https://lightdash.com",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [
-          "Node.js",
-          "dbt"
+          "Docker 또는 Kubernetes"
         ],
         "supportedAgents": [],
         "install": [],
         "usageSteps": [
-          "dbt 프로젝트를 준비합니다.",
-          "Lightdash를 자체 호스팅 환경에 배포합니다.",
-          "대시보드를 연결하여 데이터를 시각화하고 분석합니다."
+          "Lightdash Cloud에 가입하거나 Docker를 통해 자체 인프라에 배포합니다.",
+          "dbt 프로젝트와 연동하여 메트릭과 비즈니스 로직을 정의합니다.",
+          "대시보드를 구성하거나 AI 에이전트를 통해 데이터에 대한 인사이트를 조회합니다."
         ],
-        "examplePrompt": "우리 서비스의 지난달 활성 사용자 추이를 보여줘.",
+        "examplePrompt": "지난 분기 지역별 매출 상승 추이를 분석해서 보여줘.",
         "usageNote": "",
         "stars": 6264,
         "forks": 813,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.433Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:54.380Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:48.133Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:58.542Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -631,20 +719,20 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-01T06:06:41.982Z",
-      "sourceRun": "2026-12-01T15",
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
       "tool": {
         "id": "folkbench",
         "name": "Folkbench",
         "github": "https://github.com/Folkbench/folkbench",
-        "description": "AI API 중转站 추천, 순위 및 안정성 검사를 제공하며 Claude Code 등 CLI 툴 연동을 지원하는 플랫폼입니다.",
-        "longDescription": "다양한 LLM API 중계 업체의 성능과 안정성을 벤치마크하고 순위를 매기는 서비스입니다. Claude, GPT, Gemini 등의 중계 API를 개발 환경에서 쉽게 전환하고 사용할 수 있는 도구를 제공합니다.",
-        "category": "개발 도구",
+        "description": "LLM API 중전소(게이트웨이)의 성능 비교, 순위 평가 및 상태 모니터링을 제공하는 개발자 도구입니다.",
+        "longDescription": "Folkbench는 다양한 LLM API 릴레이 서비스들의 성능과 안정성을 비교하고 평가하는 플랫폼입니다. Claude Code, Codex, Gemini CLI 등 다양한 개발 환경에서 최적의 API 경로를 선택할 수 있도록 모니터링 기능을 제공합니다.",
+        "category": "AI 평가",
         "tags": [
-          "API 릴레이",
           "LLM",
-          "벤치마크",
-          "TypeScript"
+          "API",
+          "성능 평가",
+          "개발자 도구"
         ],
         "platforms": [
           "Web",
@@ -658,37 +746,38 @@
         "website": "https://folkbench.com",
         "featured": 9,
         "added": "2026-12-01",
-        "addedAt": "2026-12-01T06:04:29.510Z",
+        "addedAt": "2026-12-01T07:04:28.456Z",
         "requirements": [],
         "supportedAgents": [
-          "Claude Code"
+          "Claude Code",
+          "Gemini CLI"
         ],
         "install": [],
         "usageSteps": [
-          "웹사이트에서 추천 및 평가된 API 중계소를 확인합니다.",
-          "제공되는 설정 가이드에 따라 API 게이트웨이를 연동합니다.",
-          "CLI 도구에서 모델을 전환하여 사용합니다."
+          "Folkbench 웹사이트 또는 공식 저장소에 접속합니다.",
+          "제공되는 AI API 중계소 순위 및 성능 비교표를 확인합니다.",
+          "필요한 프록시 설정을 참고하여 개발 환경에 적용합니다."
         ],
         "examplePrompt": "",
         "usageNote": "",
-        "stars": 5005,
+        "stars": 5027,
         "forks": 29,
         "starsUpdatedAt": "2026-12-01"
       },
-      "licenseEvidenceCheckedAt": "2026-12-01T06:06:43.554Z",
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:54.573Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
         "freeEvidence": "unverified",
         "notes": [
-          "GitHub API status 403"
+          "License not verified via SPDX"
         ]
       },
       "recheckReasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-01T06:06:48.485Z",
+      "documentEvidenceCheckedAt": "2026-12-01T07:06:59.185Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -697,6 +786,569 @@
         "freeSource": "README claim only — not verified entitlement",
         "notes": []
       }
+    },
+    {
+      "id": "raylib",
+      "name": "raylib",
+      "github": "https://github.com/raysan5/raylib",
+      "license": "Zlib",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "raylib",
+        "name": "raylib",
+        "github": "https://github.com/raysan5/raylib",
+        "description": "비디오 게임 프로그래밍을 위한 간결하고 사용하기 쉬운 C 라이브러리입니다.",
+        "longDescription": "프로토타입 제작, 그래픽 응용프로그램, 임베디드 시스템 및 교육에 적합한 가볍고 순수한 코딩 중심의 게임 개발 라이브러리입니다. 복잡한 UI나 시각적 도우미 없이 순수하게 코드로 그래픽을 다룰 수 있습니다.",
+        "category": "개발 도구",
+        "tags": [
+          "C",
+          "그래픽",
+          "게임개발",
+          "임베디드",
+          "OpenGL"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": true,
+        "license": "Zlib",
+        "website": "http://www.raylib.com",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "공식 저장소에서 소스 또는 바이너리를 다운로드합니다.",
+          "프로젝트에 raylib 라이브러리를 포함합니다.",
+          "윈도우 창 생성 및 렌더링 코드를 작성하여 게임 루프를 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 35851,
+        "forks": 3418,
+        "starsUpdatedAt": "2026-12-01"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:54.805Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스"
+      ]
+    },
+    {
+      "id": "gdevelop",
+      "name": "GDevelop",
+      "github": "https://github.com/4ian/GDevelop",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "gdevelop",
+        "name": "GDevelop",
+        "github": "https://github.com/4ian/GDevelop",
+        "description": "누구나 쉽게 2D, 3D, 멀티플레이어 게임을 만들 수 있는 오픈소스 노코드 게임 엔진입니다.",
+        "longDescription": "직관적인 이벤트 기반 시스템과 모듈식 동작을 활용해 프로그래밍 지식 없이도 빠르게 게임을 제작할 수 있습니다. 모바일, 데스크톱, 웹 등 다양한 플랫폼으로 퍼블리싱을 지원합니다.",
+        "category": "개발 도구",
+        "tags": [
+          "노코드",
+          "게임엔진",
+          "2D",
+          "3D",
+          "멀티플레이어"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux",
+          "Web"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://gdevelop.io",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "GDevelop 공식 홈페이지에서 애플리케이션을 다운로드하여 설치합니다.",
+          "새 프로젝트를 생성하고 2D 또는 3D 템플릿을 선택합니다.",
+          "시각적 이벤트 에디터를 사용해 게임 로직을 구성하고 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 29512,
+        "forks": 1698,
+        "starsUpdatedAt": "2026-12-01"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-01T07:06:55.057Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ]
+    },
+    {
+      "id": "bullet3",
+      "name": "Bullet Physics SDK",
+      "github": "https://github.com/bulletphysics/bullet3",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "bullet3",
+        "name": "Bullet Physics SDK",
+        "github": "https://github.com/bulletphysics/bullet3",
+        "description": "가상현실, 게임, 로보틱스 등을 위한 실시간 충돌 검출 및 다물리 시뮬레이션 SDK입니다.",
+        "longDescription": "C++로 작성된 공식 Bullet Physics 소스 코드 저장소로, 파이썬 바인딩인 PyBullet을 통해 머신러닝과 강화학습 연구에도 널리 활용됩니다.",
+        "category": "과학·연구",
+        "tags": [
+          "물리시뮬레이션",
+          "충돌검출",
+          "로보틱스",
+          "PyBullet",
+          "C++"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "http://bulletphysics.org",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "Python 3"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "PyBullet 설치",
+            "command": "pip3 install pybullet --upgrade --user",
+            "note": "파이썬 환경에서 물리 시뮬레이션 패키지를 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "PIP를 통해 PyBullet 패키지를 설치합니다.",
+          "파이썬 스크립트에서 pybullet 모듈을 임포트합니다.",
+          "물리 세계를 초기화하고 로봇 또는 객체 시뮬레이션을 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 14930,
+        "forks": 3123,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "assimp",
+      "name": "Open Asset Import Library",
+      "github": "https://github.com/assimp/assimp",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "assimp",
+        "name": "Open Asset Import Library",
+        "github": "https://github.com/assimp/assimp",
+        "description": "40개 이상의 3D 파일 형식을 하나의 통일된 데이터 구조로 로드하는 오픈소스 라이브러리입니다.",
+        "longDescription": "다양한 3D 모델링 파일 포맷(FBX, GLTF, OBJ 등)을 메모리 내의 공통 형식으로 불러오고 내보낼 수 있도록 지원하는 에셋 파이프라인 유틸리티입니다.",
+        "category": "개발 도구",
+        "tags": [
+          "3D",
+          "에셋",
+          "파일변환",
+          "C++",
+          "그래픽"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.assimp.org",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "CMake",
+          "Ninja"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "소스 빌드",
+            "command": "git clone https://github.com/assimp/assimp && cd assimp && cmake -G Ninja -S . -B build && cd build && ninja",
+            "note": "CMake와 닌자를 사용하여 라이브러리를 빌드합니다."
+          }
+        ],
+        "usageSteps": [
+          "저장소를 클론하고 빌드 디렉토리를 생성합니다.",
+          "CMake를 실행하여 빌드 파일을 구성합니다.",
+          "컴파일된 라이브러리를 3D 애플리케이션 프로젝트에 링크하여 사용합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 13346,
+        "forks": 3297,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "tiled",
+      "name": "Tiled Map Editor",
+      "github": "https://github.com/mapeditor/tiled",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "tiled",
+        "name": "Tiled Map Editor",
+        "github": "https://github.com/mapeditor/tiled",
+        "description": "타일 기반 게임 제작을 위한 유연하고 범용적인 레벨 에디터입니다.",
+        "longDescription": "RPG, 플랫폼 등 다양한 타일 기반 게임의 맵을 크기 제한 없이 자유롭게 제작할 수 있는 에디터입니다. TMX 형식의 직관적인 맵 포맷을 지원합니다.",
+        "category": "개발 도구",
+        "tags": [
+          "타일맵",
+          "레벨에디터",
+          "게임개발",
+          "Qt",
+          "C++"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.mapeditor.org/",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "Qbs"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Qbs를 이용한 설치",
+            "command": "qbs install",
+            "note": "터미널에서 Qbs 빌드 시스템을 통해 에디터를 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "저장소를 클론하고 의존성을 확인합니다.",
+          "터미널에서 qbs install 명령어를 실행하여 빌드 및 설치합니다.",
+          "에디터를 실행하여 타일셋을 불러오고 맵 디자인을 시작합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 13106,
+        "forks": 2008,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "love",
+      "name": "LÖVE",
+      "github": "https://github.com/love2d/love",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "love",
+        "name": "LÖVE",
+        "github": "https://github.com/love2d/love",
+        "description": "Lua 언어로 가볍고 빠르게 2D 게임을 만들 수 있는 강력한 게임 프레임워크입니다.",
+        "longDescription": "Windows, macOS, Linux, 모바일 플랫폼을 지원하는 오픈소스 2D 게임 프레임워크로, 간결한 API와 유연한 구조를 제공하여 인디 게임 개발자들에게 인기가 높습니다.",
+        "category": "개발 도구",
+        "tags": [
+          "Lua",
+          "2D",
+          "게임프레임워크",
+          "크로스플랫폼",
+          "C++"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://love2d.org",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "CMake"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "CMake 빌드",
+            "command": "cmake -B build -S . --install-prefix $PWD/prefix && cmake --build build --target install",
+            "note": "CMake를 사용하여 빌드 디렉토리를 생성하고 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "Lua 언어로 게임 로직 및 메인 함수를 작성합니다.",
+          "프로젝트 폴더를 LÖVE 실행 파일에 드래그하거나 명령어로 실행합니다.",
+          "크로스플랫폼 패키징 도구를 통해 배포판을 생성합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 9024,
+        "forks": 680,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "pygame",
+      "name": "Pygame",
+      "github": "https://github.com/pygame/pygame",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "pygame",
+        "name": "Pygame",
+        "github": "https://github.com/pygame/pygame",
+        "description": "파이썬으로 멀티미디어 애플리케이션과 비디오 게임을 쉽게 만들 수 있는 오픈소스 라이브러리입니다.",
+        "longDescription": "SDL 라이브러리를 기반으로 하여 파이썬 환경에서 그래픽, 오디오, 입력 처리를 직관적으로 다룰 수 있도록 돕는 대표적인 파이썬 게임 개발 도구입니다.",
+        "category": "개발 도구",
+        "tags": [
+          "Python",
+          "SDL",
+          "멀티미디어",
+          "게임개발",
+          "파이썬"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.pygame.org",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "Python 3"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "파이썬 버전 확인",
+            "command": "python --version",
+            "note": "설치된 파이썬 버전을 확인합니다."
+          }
+        ],
+        "usageSteps": [
+          "시스템에 파이썬이 설치되어 있는지 확인합니다.",
+          "pip 패키지 매니저를 통해 pygame을 설치합니다.",
+          "파이썬 스크립트에서 pygame을 임포트하여 게임 루프와 이벤트를 구현합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 9018,
+        "forks": 4305,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "recastnavigation",
+      "name": "Recast Navigation",
+      "github": "https://github.com/recastnavigation/recastnavigation",
+      "license": "Zlib",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "recastnavigation",
+        "name": "Recast Navigation",
+        "github": "https://github.com/recastnavigation/recastnavigation",
+        "description": "게임 및 시뮬레이션을 위한 업계 표준 네비게이션 메시(Navmesh) 생성 및 경로탐색 툴셋입니다.",
+        "longDescription": "레벨 지형으로부터 자동으로 네비게이션 메시를 생성하며, 빠르고 유연한 경로 탐색과 군집 시뮬레이션을 지원하여 수많은 상용 게임 엔진에 탑재되어 있습니다.",
+        "category": "개발 도구",
+        "tags": [
+          "내비메시",
+          "경로탐색",
+          "AI",
+          "게임개발",
+          "C++"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": true,
+        "license": "Zlib",
+        "website": "http://recastnav.com/",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "C++ 컴파일러"
+        ],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "소스 코드를 클론하고 RecastDemo 프로젝트 빌드 설정을 확인합니다.",
+          "지형 데이터를 입력하여 내비게이션 메시 자동 생성 기능을 테스트합니다.",
+          "생성된 경로 탐색 및 길찾기 모듈을 커스텀 게임 엔진에 통합합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 8336,
+        "forks": 1871,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "panda3d",
+      "name": "Panda3D",
+      "github": "https://github.com/panda3d/panda3d",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16",
+      "tool": {
+        "id": "panda3d",
+        "name": "Panda3D",
+        "github": "https://github.com/panda3d/panda3d",
+        "description": "디즈니와 카네기 멜론 대학이 개발한 파이썬 및 C++ 겸용 강력한 오픈소스 3D 게임 엔진입니다.",
+        "longDescription": "성숙하고 안정적인 3D 렌더링 및 게임 개발 프레임워크로, 상업적 용도를 포함해 누구나 자유롭게 사용할 수 있는 유연한 라이선스를 제공합니다.",
+        "category": "개발 도구",
+        "tags": [
+          "3D",
+          "게임엔진",
+          "Python",
+          "C++",
+          "렌더링"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.panda3d.org/",
+        "featured": 9,
+        "added": "2026-12-01",
+        "addedAt": "2026-12-01T07:04:28.456Z",
+        "requirements": [
+          "Python 3",
+          "pip"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "PIP 패키지 설치",
+            "command": "pip install panda3d",
+            "note": "파이썬 환경에서 Panda3D를 간단히 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "PIP 명령어를 이용해 패키지를 설치합니다.",
+          "파이썬 스크립트에서 ShowBase를 상속받아 3D 애플리케이션 클래스를 정의합니다.",
+          "모델을 로드하고 씬에 배치한 뒤 애플리케이션을 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 5282,
+        "forks": 906,
+        "starsUpdatedAt": "2026-12-01"
+      }
+    },
+    {
+      "id": "phantom-camera",
+      "name": "Phantom Camera",
+      "github": "https://github.com/ramokz/phantom-camera",
+      "license": "MIT",
+      "status": "auto_approved",
+      "reasons": [],
+      "checkedAt": "2026-12-01T07:06:51.503Z",
+      "sourceRun": "2026-12-01T16"
     },
     {
       "id": "treesheets",
@@ -2483,87 +3135,6 @@
         "오픈소스 또는 무료 조건 미확인"
       ],
       "documentEvidenceCheckedAt": "2026-12-01T04:06:53.809Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      }
-    },
-    {
-      "id": "spacetimedb",
-      "name": "SpacetimeDB",
-      "github": "https://github.com/clockworklabs/SpacetimeDB",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-01T04:06:46.941Z",
-      "sourceRun": "2026-12-01T13",
-      "tool": {
-        "id": "spacetimedb",
-        "name": "SpacetimeDB",
-        "github": "https://github.com/clockworklabs/SpacetimeDB",
-        "description": "애플리케이션 로직을 데이터베이스 내부에 직접 업로드하여 실시간 동기화를 지원하는 관계형 데이터베이스입니다.",
-        "longDescription": "서버 없이 클라이언트가 데이터베이스와 직접 통신하며 실시간 상호작용을 처리할 수 있는 관계형 데이터베이스 서버입니다. 멀티플레이어 게임이나 실시간 협업 도구 개발에 적합합니다.",
-        "category": "데이터베이스",
-        "tags": [
-          "관계형 데이터베이스",
-          "실시간",
-          "Rust",
-          "웹 개발",
-          "서버리스"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://spacetimedb.com",
-        "featured": 9,
-        "added": "2026-12-01",
-        "addedAt": "2026-12-01T04:04:36.867Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "CLI 설치 (macOS / Linux)",
-            "command": "curl -sSf https://install.spacetimedb.com | sh",
-            "note": "SpacetimeDB CLI를 다운로드하고 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "설치 스크립트를 실행하여 CLI를 설치합니다.",
-          "spacetime login 명령어로 GitHub 인증을 진행합니다.",
-          "spacetime dev --template chat-room 명령어로 프로젝트 개발을 시작합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 25577,
-        "forks": 1131,
-        "starsUpdatedAt": "2026-12-01"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-01T04:06:49.271Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-01T04:06:54.420Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -22721,83 +23292,6 @@
       "recheckedAt": "2026-11-29T13:06:55.154Z"
     },
     {
-      "id": "gdevelop",
-      "name": "GDevelop",
-      "github": "https://github.com/4ian/GDevelop",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-29T13:06:47.558Z",
-      "sourceRun": "2026-11-29T22",
-      "tool": {
-        "id": "gdevelop",
-        "name": "GDevelop",
-        "github": "https://github.com/4ian/GDevelop",
-        "description": "누구나 쉽게 2D, 3D, 멀티플레이어 게임을 개발할 수 있는 오픈소스 노코드 게임 엔진입니다.",
-        "longDescription": "직관적인 이벤트 기반 시스템과 모듈형 동작을 사용하여 프로그래밍 없이도 모바일, 데스크톱, 웹용 게임을 만들 수 있습니다. AI 도구가 함께 코딩하거나 보조하는 기능을 지원합니다.",
-        "category": "영상·애니메이션",
-        "tags": [
-          "게임 엔진",
-          "노코드",
-          "JavaScript"
-        ],
-        "platforms": [
-          "Web",
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://gdevelop.io",
-        "featured": 9,
-        "added": "2026-11-29",
-        "addedAt": "2026-11-29T13:04:25.730Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "GDevelop 앱을 실행하고 새 프로젝트를 생성합니다.",
-          "이벤트 기반 시스템과 동작을 설정하여 게임 로직을 구성합니다.",
-          "AI 도구의 도움을 받아 레벨이나 오브젝트를 생성합니다.",
-          "모바일, 데스크톱 또는 웹 플랫폼으로 게임을 내보냅니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 29443,
-        "forks": 1695,
-        "starsUpdatedAt": "2026-11-29"
-      },
-      "licenseEvidenceCheckedAt": "2026-11-29T13:06:48.432Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-11-29T13:06:51.423Z",
-      "documentEvidence": {
-        "license": "MIT",
-        "verifiedLicense": null,
-        "licenseSource": "LICENSE header only, unverified",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-11-29T13:06:55.666Z"
-    },
-    {
       "id": "budibase",
       "name": "Budibase",
       "github": "https://github.com/Budibase/budibase",
@@ -24376,80 +24870,6 @@
         "forks": 183,
         "starsUpdatedAt": "2026-11-29"
       }
-    },
-    {
-      "id": "raylib",
-      "name": "raylib",
-      "github": "https://github.com/raysan5/raylib",
-      "license": "Zlib",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스"
-      ],
-      "checkedAt": "2026-11-29T09:06:36.141Z",
-      "sourceRun": "2026-11-29T18",
-      "tool": {
-        "id": "raylib",
-        "name": "raylib",
-        "github": "https://github.com/raysan5/raylib",
-        "description": "비디오 게임 프로그래밍을 쉽게 학습하고 프로토타이핑할 수 있는 가벼운 C 라이브러리입니다.",
-        "longDescription": "Borland BGI와 XNA 프레임워크에서 영감을 받아 제작된 가벼운 그래픽 및 게임 개발 라이브러리입니다. 복잡한 인터페이스 없이 코딩에 집중할 수 있도록 설계되어 교육 및 그래픽 애플리케이션 프로토타이핑에 적합합니다.",
-        "category": "개발 도구",
-        "tags": [
-          "C",
-          "게임개발",
-          "그래픽"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux",
-          "Web"
-        ],
-        "free": true,
-        "openSource": true,
-        "license": "Zlib",
-        "website": "http://www.raylib.com",
-        "featured": 9,
-        "added": "2026-11-29",
-        "addedAt": "2026-11-29T09:04:27.768Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "공식 웹사이트 또는 릴리즈 페이지에서 바이너리 및 예제 코드를 확인합니다.",
-          "C 컴파일러 환경에서 raylib 라이브러리를 링크하여 프로젝트를 빌드합니다.",
-          "창을 열고 그래픽 요소를 렌더링하는 코드를 작성하여 실행합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 35825,
-        "forks": 3416,
-        "starsUpdatedAt": "2026-11-29"
-      },
-      "licenseEvidenceCheckedAt": "2026-11-29T09:06:37.041Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스"
-      ],
-      "documentEvidenceCheckedAt": "2026-11-29T09:06:40.625Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "claimed_free",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-11-29T09:06:53.381Z"
     },
     {
       "id": "thingsboard",
@@ -29945,67 +30365,6 @@
       "reasons": [],
       "checkedAt": "2026-11-28T13:06:30.118Z",
       "sourceRun": "2026-11-28T22"
-    },
-    {
-      "id": "bullet3",
-      "name": "Bullet Physics SDK",
-      "github": "https://github.com/bulletphysics/bullet3",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-28T13:06:30.118Z",
-      "sourceRun": "2026-11-28T22",
-      "tool": {
-        "id": "bullet3",
-        "name": "Bullet Physics SDK",
-        "github": "https://github.com/bulletphysics/bullet3",
-        "description": "실시간 충돌 감지 및 다중 물리 시뮬레이션을 지원하는 오픈소스 C++ 물리 엔진입니다.",
-        "longDescription": "게임 개발, 가상현실(VR), 로보틱스, 머신러닝 연구 등에서 강체 및 연체 물리 연산을 수행할 수 있도록 파이썬 바인딩(PyBullet) 등을 함께 제공합니다.",
-        "category": "개발 도구",
-        "tags": [
-          "물리 엔진",
-          "시뮬레이션",
-          "로보틱스",
-          "C++",
-          "PyBullet"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "http://bulletphysics.org",
-        "featured": 9,
-        "added": "2026-11-28",
-        "addedAt": "2026-11-28T13:04:27.220Z",
-        "requirements": [
-          "Python 3"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "PyBullet 설치",
-            "command": "pip3 install pybullet --upgrade --user",
-            "note": "파이썬 환경에 물리 시뮬레이션 패키지를 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "pip을 통해 pybullet 패키지를 설치합니다.",
-          "파이썬 스크립트에서 pybullet 환경을 임포트합니다.",
-          "물리 시뮬레이션 예제 코드를 실행하여 동작을 확인합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 14913,
-        "forks": 3125,
-        "starsUpdatedAt": "2026-11-28"
-      }
     },
     {
       "id": "beast",
@@ -36887,175 +37246,6 @@
       }
     },
     {
-      "id": "assimp",
-      "name": "Open Asset Import Library",
-      "github": "https://github.com/assimp/assimp",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-27T12:07:27.416Z",
-      "sourceRun": "2026-11-27T21",
-      "tool": {
-        "id": "assimp",
-        "name": "Open Asset Import Library",
-        "github": "https://github.com/assimp/assimp",
-        "description": "40개 이상의 3D 파일 포맷을 하나의 깨끗하고 통일된 메모리 구조로 로드하는 오픈소스 라이브러리입니다.",
-        "longDescription": "다양한 3D 모델 파일 형식을 공통된 내부 형식으로 변환하여 게임 엔진이나 그래픽 애플리케이션에서 쉽게 활용할 수 있도록 지원합니다. C 및 C++ 개발 환경을 지원하며 다수의 포맷 내보내기 기능도 제공합니다.",
-        "category": "개발 도구",
-        "tags": [
-          "C++",
-          "3D",
-          "에셋 파이프라인",
-          "GLTF",
-          "FBX"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.assimp.org",
-        "featured": 9,
-        "added": "2026-11-27",
-        "addedAt": "2026-11-27T12:04:26.233Z",
-        "requirements": [
-          "CMake",
-          "Ninja",
-          "C++ 컴파일러"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "저장소 클론 및 빌드",
-            "command": "git clone https://github.com/assimp/assimp && cd assimp && cmake -G Ninja -S . -B build && cd build && ninja",
-            "note": "CMake와 Ninja를 사용하여 Assimp를 빌드합니다."
-          }
-        ],
-        "usageSteps": [
-          "저장소를 클론하고 빌드 디렉토리를 생성합니다.",
-          "CMake 및 Ninja를 통해 프로젝트를 구성하고 컴파일합니다.",
-          "생성된 라이브러리를 3D 애플리케이션 프로젝트에 연동합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "테스트를 위한 별도의 모델 데이터베이스 저장소를 제공합니다.",
-        "stars": 13345,
-        "forks": 3295,
-        "starsUpdatedAt": "2026-11-27"
-      },
-      "licenseEvidenceCheckedAt": "2026-11-27T12:31:35.965Z",
-      "documentEvidenceCheckedAt": "2026-11-27T12:31:35.965Z",
-      "lastVerifiedAt": "2026-11-27T12:31:35.965Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ]
-    },
-    {
-      "id": "tiled",
-      "name": "Tiled Map Editor",
-      "github": "https://github.com/mapeditor/tiled",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-27T12:07:27.416Z",
-      "sourceRun": "2026-11-27T21",
-      "tool": {
-        "id": "tiled",
-        "name": "Tiled Map Editor",
-        "github": "https://github.com/mapeditor/tiled",
-        "description": "RPG, 플랫포머 등 모든 타일 기반 게임 제작을 위한 유연하고 범용적인 타일 맵 편집기입니다.",
-        "longDescription": "맵 크기, 타일 크기, 레이어 수에 제한이 없는 범용 레벨 에디터입니다. TMX 형식의 직관적인 맵 파일을 지원하며, 다양한 타일셋과 커스텀 속성을 지정하여 게임 개발 워크플로우를 효율적으로 만들어 줍니다.",
-        "category": "개발 도구",
-        "tags": [
-          "C++",
-          "Qt",
-          "레벨 에디터",
-          "타일맵",
-          "게임 개발"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.mapeditor.org/",
-        "featured": 9,
-        "added": "2026-11-27",
-        "addedAt": "2026-11-27T12:04:26.233Z",
-        "requirements": [
-          "Qbs 빌드 시스템",
-          "Qt 프레임워크"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "Tiled 설치",
-            "command": "qbs install",
-            "note": "터미널에서 Qbs를 통해 Tiled를 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "Qt 및 Qbs 빌드 도구를 설치합니다.",
-          "소스 코드 디렉토리에서 qbs install 명령어를 실행합니다.",
-          "설치된 Tiled 에디터를 실행하여 타일 맵을 디자인합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "커스텀 플러그인 컴파일 시 Rpath 설정이 적용됩니다.",
-        "stars": 13099,
-        "forks": 2005,
-        "starsUpdatedAt": "2026-11-27"
-      },
-      "licenseEvidenceCheckedAt": "2026-11-27T12:31:36.568Z",
-      "documentEvidenceCheckedAt": "2026-11-27T12:31:36.568Z",
-      "lastVerifiedAt": "2026-11-27T12:31:36.568Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ]
-    },
-    {
       "id": "o3de",
       "name": "Open 3D Engine (O3DE)",
       "github": "https://github.com/o3de/o3de",
@@ -37119,122 +37309,6 @@
         "usageNote": "대용량 바이너리 처리를 위해 Git LFS가 필수적으로 요구됩니다.",
         "stars": 9935,
         "forks": 2603,
-        "starsUpdatedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "pygame",
-      "name": "Pygame",
-      "github": "https://github.com/pygame/pygame",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-27T12:07:27.416Z",
-      "sourceRun": "2026-11-27T21",
-      "tool": {
-        "id": "pygame",
-        "name": "Pygame",
-        "github": "https://github.com/pygame/pygame",
-        "description": "SDL 라이브러리를 기반으로 파이썬에서 멀티미디어 애플리케이션과 게임을 제작할 수 있는 오픈소스 라이브러리입니다.",
-        "longDescription": "파이썬 언어로 비디오 게임 및 멀티미디어 프로그램을 직관적으로 작성할 수 있도록 돕는 크로스플랫폼 라이브러리입니다. SDL 및 다양한 관련 라이브러리의 복잡한 기능을 추상화하여 초보자와 전문가 모두 쉽게 활용할 수 있습니다.",
-        "category": "개발 도구",
-        "tags": [
-          "Python",
-          "SDL",
-          "게임 개발",
-          "멀티미디어",
-          "2D"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.pygame.org",
-        "featured": 9,
-        "added": "2026-11-27",
-        "addedAt": "2026-11-27T12:04:26.233Z",
-        "requirements": [
-          "Python 3"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "파이썬 버전 확인",
-            "command": "python --version",
-            "note": "시스템에 파이썬이 올바르게 설치되어 있는지 확인합니다."
-          }
-        ],
-        "usageSteps": [
-          "명령 프롬프트나 터미널에서 파이썬이 설치되어 있는지 확인합니다.",
-          "pip 명령어를 통해 Pygame 라이브러리를 설치합니다.",
-          "파이썬 스크립트에서 pygame을 임포트하여 게임 루프와 그래픽 로직을 작성합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "설치 전 시스템에 호환되는 Python 3 버전이 준비되어 있어야 합니다.",
-        "stars": 9019,
-        "forks": 4299,
-        "starsUpdatedAt": "2026-11-27"
-      }
-    },
-    {
-      "id": "recastnavigation",
-      "name": "Recast Navigation",
-      "github": "https://github.com/recastnavigation/recastnavigation",
-      "license": "Zlib",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스"
-      ],
-      "checkedAt": "2026-11-27T12:07:27.416Z",
-      "sourceRun": "2026-11-27T21",
-      "tool": {
-        "id": "recastnavigation",
-        "name": "Recast Navigation",
-        "github": "https://github.com/recastnavigation/recastnavigation",
-        "description": "게임 업계에서 널리 쓰이는 최첨단 네비게이션 메시(Navmesh) 생성 및 경로 탐색 툴셋입니다.",
-        "longDescription": "임의의 레벨 지오메트리로부터 자동으로 네비게이션 메시를 생성하며, 빠르고 유연한 군중 시뮬레이션과 길찾기 기능을 제공합니다. Unity, Unreal, Godot 등 수많은 AAA 및 인디 게임 엔진의 AI 네비게이션 기반으로 활용됩니다.",
-        "category": "개발 도구",
-        "tags": [
-          "C++",
-          "네비게이션",
-          "경로 탐색",
-          "AI",
-          "게임 개발"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": true,
-        "license": "Zlib",
-        "website": "http://recastnav.com/",
-        "featured": 9,
-        "added": "2026-11-27",
-        "addedAt": "2026-11-27T12:04:26.233Z",
-        "requirements": [
-          "C++98 호환 컴파일러",
-          "CMake"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "프로젝트 저장소를 클론하거나 서브모듈로 추가합니다.",
-          "RecastDemo 프로젝트를 빌드하여 기능과 데모를 확인합니다.",
-          "Recast 및 Detour 모듈을 자체 게임 엔진이나 프로젝트에 통합합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "외부 의존성이 없어 C++98 컴파일러만으로 빌드가 가능합니다.",
-        "stars": 8246,
-        "forks": 1866,
         "starsUpdatedAt": "2026-11-27"
       }
     },
@@ -57395,66 +57469,6 @@
       ]
     },
     {
-      "id": "love",
-      "name": "LÖVE",
-      "github": "https://github.com/love2d/love",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-19T22:07:15.667Z",
-      "sourceRun": "2026-11-20T07",
-      "tool": {
-        "id": "love",
-        "name": "LÖVE",
-        "github": "https://github.com/love2d/love",
-        "description": "Lua 언어를 사용하여 빠르고 가볍게 2D 게임을 만들 수 있는 게임 프레임워크입니다.",
-        "longDescription": "크로스플랫폼 환경을 지원하는 오픈소스 2D 게임 엔진으로, Lua 스크립트를 통해 직관적이고 빠르게 게임 프로토타입과 정식 타이틀을 제작할 수 있습니다.",
-        "category": "개발 도구",
-        "tags": [
-          "Lua",
-          "LÖVE",
-          "게임엔진",
-          "2D게임"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://love2d.org",
-        "featured": 9,
-        "added": "2026-11-19",
-        "addedAt": "2026-11-19T22:04:35.611Z",
-        "requirements": [
-          "CMake"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "CMake 빌드",
-            "command": "cmake -B build -S . --install-prefix $PWD/prefix\ncmake --build build --target install -j$(nproc)",
-            "note": "CMake를 활용해 빌드 디렉토리를 생성하고 컴파일합니다."
-          }
-        ],
-        "usageSteps": [
-          "LÖVE 런타임을 다운로드하거나 소스코드를 빌드합니다.",
-          "main.lua 파일을 생성하고 게임 로직(load, update, draw)을 작성합니다.",
-          "프로젝트 폴더를 LÖVE 실행 파일로 드래그하여 실행합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 8975,
-        "forks": 674,
-        "starsUpdatedAt": "2026-11-19"
-      }
-    },
-    {
       "id": "flaxengine",
       "name": "Flax Engine",
       "github": "https://github.com/FlaxEngine/FlaxEngine",
@@ -61812,67 +61826,6 @@
       "reasons": [],
       "checkedAt": "2026-11-16T04:06:33.496Z",
       "sourceRun": "2026-11-16T13"
-    },
-    {
-      "id": "panda3d",
-      "name": "panda3d",
-      "github": "https://github.com/panda3d/panda3d",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-11-16T03:06:36.255Z",
-      "sourceRun": "2026-11-16T12",
-      "tool": {
-        "id": "panda3d",
-        "name": "panda3d",
-        "github": "https://github.com/panda3d/panda3d",
-        "description": "디즈니와 카네기 멜론 대학교가 개발한 강력하고 성숙한 파이썬 및 C++용 오픈소스 3D 게임 엔진입니다.",
-        "longDescription": "상업적 용도를 포함해 누구나 무료로 사용할 수 있으며, 유연한 라이선스를 바탕으로 3D 렌더링 및 게임 개발 프레임워크를 제공합니다.",
-        "category": "개발 도구",
-        "tags": [
-          "Python",
-          "C++",
-          "게임엔진",
-          "3D렌더링",
-          "크로스플랫폼"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.panda3d.org/",
-        "featured": 9,
-        "added": "2026-11-16",
-        "addedAt": "2026-11-16T03:04:26.126Z",
-        "requirements": [
-          "Python"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "pip로 설치",
-            "command": "pip install panda3d",
-            "note": "파이썬 환경에서 pip 명령어를 통해 간단히 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "파이썬이 설치된 환경에서 터미널을 엽니다.",
-          "pip install panda3d 명령어를 실행하여 패키지를 설치합니다.",
-          "파이썬 스크립트에서 Panda3D를 임포트하여 3D 애플리케이션을 개발합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "개발 빌드를 설치하려면 별도의 인덱스 URL 옵션을 사용할 수 있습니다.",
-        "stars": 5274,
-        "forks": 902,
-        "starsUpdatedAt": "2026-11-16"
-      }
     },
     {
       "id": "ultralight",
@@ -112110,16 +112063,6 @@
       "reasons": [],
       "checkedAt": "2026-10-19T01:06:04.174Z",
       "sourceRun": "2026-10-19T10"
-    },
-    {
-      "id": "mayo",
-      "name": "Mayo",
-      "github": "https://github.com/fougue/mayo",
-      "license": "BSD-2-Clause",
-      "status": "auto_approved",
-      "reasons": [],
-      "checkedAt": "2026-10-19T00:06:06.093Z",
-      "sourceRun": "2026-10-19T09"
     }
   ]
 }
