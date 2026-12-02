@@ -1,5 +1,104 @@
 [
   {
+    "id": "cpamp",
+    "name": "CPAMP",
+    "github": "https://github.com/cpamp-hq/cpamp",
+    "description": "AI API 게이트웨이 요청, 사용량, 비용, 할당량 및 계정 상태를 모니터링하는 자체 호스팅 관리 패널입니다.",
+    "longDescription": "CPA 및 CLIProxyAPI 환경을 위한 통합 대시보드로, LLM API 사용량 추적, 비용 분석, 실패율 모니터링, 할당량 관리 등의 기능을 단일 바이너리나 도커 환경에서 제공합니다.",
+    "category": "개발 도구",
+    "tags": [
+      "AI 게이트웨이",
+      "모니터링",
+      "비용 분석",
+      "Go",
+      "OpenAI"
+    ],
+    "platforms": [
+      "Web",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "MIT",
+    "website": "https://cpamp.seakee.dev/",
+    "featured": 9,
+    "added": "2026-12-02",
+    "addedAt": "2026-12-02T10:04:35.403Z",
+    "requirements": [
+      "Docker"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "Docker Pull",
+        "command": "docker pull seakee/cpa-manager-plus",
+        "note": "Docker 허브에서 이미지를 받아와 컨테이너를 실행합니다."
+      }
+    ],
+    "usageSteps": [
+      "Docker를 통해 CPAMP 컨테이너를 실행합니다.",
+      "웹 관리자 패널에 접속하여 초기 계정을 설정합니다.",
+      "사용 중인 AI API 키 및 게이트웨이 엔드포인트를 연결합니다.",
+      "대시보드에서 실시간 요청량과 비용을 모니터링합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "프록시 API 설정에 따라 환경 변수 주입이 필요합니다.",
+    "stars": 4122,
+    "forks": 468,
+    "starsUpdatedAt": "2026-12-02"
+  },
+  {
+    "id": "logchef",
+    "name": "Logchef",
+    "github": "https://github.com/mr-karan/logchef",
+    "description": "ClickHouse 및 VictoriaLogs를 위한 자체 호스팅 로그 분석 및 관측성 플랫폼입니다.",
+    "longDescription": "단일 바이너리로 실행되며 로그 검색, 라이브 테일, 대시보드, 알림, 접근 제어 및 MCP 서버 기능을 제공합니다. 기존 로그 백엔드 데이터 구조를 변경하지 않고 강력한 쿼리 환경을 구축할 수 있습니다.",
+    "category": "시스템·인프라",
+    "tags": [
+      "로그 분석",
+      "ClickHouse",
+      "관측성",
+      "대시보드",
+      "Go"
+    ],
+    "platforms": [
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "AGPL-3.0",
+    "website": "https://logchef.app/",
+    "featured": 9,
+    "added": "2026-12-02",
+    "addedAt": "2026-12-02T10:04:35.403Z",
+    "requirements": [
+      "ClickHouse 또는 VictoriaLogs"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "Helm 설치",
+        "command": "helm install logchef ./deployment/helm --namespace logchef --create-namespace",
+        "note": "Kubernetes 환경에서 헬름 차트를 사용하여 Logchef를 배포합니다."
+      }
+    ],
+    "usageSteps": [
+      "ClickHouse 또는 VictoriaLogs 백엔드를 준비합니다.",
+      "Helm 차트나 단일 바이너리를 통해 Logchef를 실행합니다.",
+      "설정 파일에 로그 백엔드 연결 정보를 입력합니다.",
+      "웹 인터페이스에 접속하여 로그를 탐색하고 대시보드를 구성합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "배포 전 Helm values.yaml 파일을 검토하여 환경 설정을 완료해야 합니다.",
+    "stars": 953,
+    "forks": 67,
+    "starsUpdatedAt": "2026-12-02"
+  },
+  {
     "id": "homedroid",
     "name": "Homedroid",
     "github": "https://github.com/sudiptacmd/homedroid",
