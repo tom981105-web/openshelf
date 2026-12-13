@@ -1,5 +1,100 @@
 [
   {
+    "id": "telegram-archive",
+    "name": "Telegram Archive",
+    "github": "https://github.com/GeiserX/Telegram-Archive",
+    "description": "텔레그램 대화 기록을 자동으로 증분 백업하고 실제 앱과 유사한 웹 뷰어로 조회할 수 있는 도구입니다.",
+    "longDescription": "주기적으로 메시지, 미디어, 수정 및 삭제 내역을 SQLite 또는 PostgreSQL에 백업하며, 텔레그램과 직접 통신하지 않는 안전한 로컬 웹 뷰어를 제공합니다.",
+    "category": "개인 도구",
+    "tags": [
+      "백업",
+      "텔레그램",
+      "보존",
+      "Docker",
+      "Python"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "GPL-3.0",
+    "website": "https://geiserx.github.io/Telegram-Archive/",
+    "featured": 9,
+    "added": "2026-12-13",
+    "addedAt": "2026-12-13T18:04:48.072Z",
+    "requirements": [
+      "Docker",
+      "Docker Compose",
+      "Telegram API ID 및 Hash"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "Docker Compose 파일 다운로드",
+        "command": "curl -fsSLO https://raw.githubusercontent.com/GeiserX/Telegram-Archive/main/docker-compose.yml",
+        "note": "기본 도커 컴포설 설정을 내려받습니다."
+      }
+    ],
+    "usageSteps": [
+      "my.telegram.org에서 API 자격 증명을 발급받습니다.",
+      "환경 변수 파일(.env)에 자격 증명을 입력합니다.",
+      "docker compose up 명령어로 백업 서비스를 실행합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "",
+    "stars": 267,
+    "forks": 49,
+    "starsUpdatedAt": "2026-12-13"
+  },
+  {
+    "id": "hls-restream-proxy",
+    "name": "HLS Restream Proxy",
+    "github": "https://github.com/pcruz1905/hls-restream-proxy",
+    "description": "미디어 서버(Jellyfin/Emby/Plex)를 위한 가벼운 HLS 리스트림 프록시 및 헤더 주입 도구입니다.",
+    "longDescription": "특정 HTTP 헤더를 요구하는 외부 IPTV 및 HLS 스트림 소스와 미디어 서버 사이에 위치하여 요청 헤더를 주입하고 재생 목록을 변환해 주는 리버스 프록시입니다.",
+    "category": "시스템·인프라",
+    "tags": [
+      "HLS",
+      "미디어 서버",
+      "프록시",
+      "IPTV",
+      "Python"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "MIT",
+    "website": "https://github.com/pcruz1905/hls-restream-proxy",
+    "featured": 9,
+    "added": "2026-12-13",
+    "addedAt": "2026-12-13T18:04:48.072Z",
+    "requirements": [
+      "Python 3.8+",
+      "Docker"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "Docker로 실행",
+        "command": "docker run -d --name hls-proxy -p 8089:8089 -v ./channels.conf:/app/channels.conf pcruz1905/hls-restream-proxy",
+        "note": "설정 파일을 마운트하여 컨테이너를 실행합니다."
+      }
+    ],
+    "usageSteps": [
+      "저장소를 복제하고 채널 설정 파일을 작성합니다.",
+      "도커 컴포즈 또는 단일 명령어로 프록시를 실행합니다.",
+      "미디어 서버에서 프록시 주소를 스트림 소스로 등록합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "",
+    "stars": 260,
+    "forks": 18,
+    "starsUpdatedAt": "2026-12-13"
+  },
+  {
     "id": "camoucat",
     "name": "camoucat",
     "github": "https://github.com/daijro/camoucat",
