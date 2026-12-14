@@ -1,7 +1,173 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T03:11:50.676Z",
+  "updatedAt": "2026-12-14T04:06:49.363Z",
   "items": [
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "github": "https://github.com/elastic/elasticsearch",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "elasticsearch",
+        "name": "Elasticsearch",
+        "github": "https://github.com/elastic/elasticsearch",
+        "description": "속도와 관련성에 최적화된 분산 검색 및 분석 엔진이자 벡터 데이터베이스.",
+        "longDescription": "방대한 데이터셋을 대상으로 실시간에 가까운 검색을 지원하며, 벡터 검색과 생성형 AI 애플리케이션 연동을 위한 강력한 기능을 제공합니다.",
+        "category": "지식·검색",
+        "tags": [
+          "검색엔진",
+          "벡터데이터베이스",
+          "Java"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.elastic.co/products/elasticsearch",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Docker 또는 Java 환경"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Docker 실행",
+            "command": "docker run -p 9200:9200 -p 5601:5601 -e \"discovery.type=single-node\" docker.elastic.co/elasticsearch/elasticsearch:8.11.0",
+            "note": "Docker를 통해 단일 노드 Elasticsearch를 로컬에 실행합니다."
+          }
+        ],
+        "usageSteps": [
+          "Docker 또는 패키지를 통해 Elasticsearch 서비스를 시작합니다.",
+          "REST API 또는 클라이언트 라이브러리를 통해 인덱스를 생성합니다.",
+          "데이터를 투입하고 전문 검색(Full-text Search)이나 벡터 검색을 수행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "로컬 테스트 시 기본 인증 및 환경 설정(`.env`)을 확인해야 합니다.",
+        "stars": 79490,
+        "forks": 26204,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:39.817Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:42.915Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      },
+      "recheckAttempts": 1,
+      "recheckedAt": "2026-12-14T04:06:46.700Z"
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "github": "https://github.com/meilisearch/meilisearch",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "meilisearch",
+        "name": "Meilisearch",
+        "github": "https://github.com/meilisearch/meilisearch",
+        "description": "AI 기반 하이브리드 검색을 지원하는 초고속 오픈소스 검색 엔진 API",
+        "longDescription": "웹사이트와 애플리케이션에 쉽게 통합할 수 있는 실시간 검색 엔진입니다. 오타 교정, 전문 검색, 의미론적 검색 및 하이브리드 검색을 지원합니다.",
+        "category": "지식·검색",
+        "tags": [
+          "검색엔진",
+          "API",
+          "Rust"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.meilisearch.com",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Docker"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Docker 실행",
+            "command": "docker run -it --rm -p 7700:7700 -v $(pwd)/meili_data:/meili_data getmeili/meilisearch:v1.3",
+            "note": "Docker 컨테이너를 사용하여 Meilisearch 인스턴스를 즉시 실행합니다."
+          }
+        ],
+        "usageSteps": [
+          "Docker나 Meilisearch Cloud를 통해 인스턴스를 실행합니다.",
+          "API 키를 발급받고 문서 데이터를 인덱스에 추가합니다.",
+          "REST API를 호출하여 실시간 검색 결과를 확인합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 60210,
+        "forks": 2822,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:40.008Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:43.158Z",
+      "documentEvidence": {
+        "license": "MIT",
+        "verifiedLicense": null,
+        "licenseSource": "LICENSE header only, unverified",
+        "freeClaim": "claimed_free",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      },
+      "recheckAttempts": 1,
+      "recheckedAt": "2026-12-14T04:06:47.354Z"
+    },
     {
       "id": "budibase",
       "name": "Budibase",
@@ -12,24 +178,21 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
       "tool": {
         "id": "budibase",
         "name": "Budibase",
         "github": "https://github.com/Budibase/budibase",
-        "description": "업무 프로세스를 간소화하는 오픈소스 AI 에이전트 및 로우코드 앱 플랫폼",
-        "longDescription": "다양한 비즈니스 시스템과 연동하여 요청 처리, 워크플로 자동화, 승인 관리를 수행하는 오픈소스 플랫폼입니다. 자체 인프라에 도커나 쿠버네티스로 직접 호스팅하거나 클라우드 버전을 사용할 수 있습니다.",
+        "description": "사내 운영 자동화와 AI 에이전트, 내부 애플리케이션을 구축하는 오픈소스 로코드 플랫폼입니다.",
+        "longDescription": "개발자가 수백 시간 동안 반복 작업하는 에이전트, 앱, 자동화 워크플로우 구축을 간소화합니다. 다양한 비즈니스 시스템과 연동하여 프로세스를 효율화합니다.",
         "category": "업무 자동화",
         "tags": [
-          "업무 자동화",
-          "로우코드",
-          "AI 에이전트"
+          "로코드",
+          "업무자동화",
+          "AI에이전트"
         ],
         "platforms": [
-          "Linux",
-          "macOS",
-          "Windows",
           "Web"
         ],
         "free": true,
@@ -38,25 +201,30 @@
         "website": "https://budibase.com",
         "featured": 9,
         "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
+        "addedAt": "2026-12-14T04:04:35.998Z",
         "requirements": [
-          "Docker",
-          "Kubernetes"
+          "Docker 또는 Kubernetes"
         ],
         "supportedAgents": [],
-        "install": [],
+        "install": [
+          {
+            "title": "Docker Compose 배포",
+            "command": "docker-compose up -d",
+            "note": "Docker를 활용해 로컬 또는 서버에 Budibase를 설치합니다."
+          }
+        ],
         "usageSteps": [
-          "도커 또는 쿠버네티스를 이용해 인스턴스를 실행합니다.",
-          "웹 인터페이스에 접속하여 데이터 소스를 연결합니다.",
-          "AI 에이전트와 워크플로 자동화 규칙을 구성합니다."
+          "Docker 또는 Kubernetes를 통해 플랫폼을 배포합니다.",
+          "웹 UI에 접속하여 관리자 계정을 설정합니다.",
+          "데이터 소스를 연결하고 AI 에이전트 및 자동화 워크플로우를 구성합니다."
         ],
         "examplePrompt": "",
-        "usageNote": "셀프 호스팅 시 도커나 쿠버네티스 환경 설정이 필요합니다.",
+        "usageNote": "",
         "stars": 28471,
         "forks": 2240,
         "starsUpdatedAt": "2026-12-14"
       },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:41.812Z",
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:40.204Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
@@ -69,7 +237,7 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:44.429Z",
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:43.350Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -79,86 +247,7 @@
         "notes": []
       },
       "recheckAttempts": 1,
-      "recheckedAt": "2026-12-14T03:11:47.901Z"
-    },
-    {
-      "id": "companyos",
-      "name": "CompanyOS",
-      "github": "https://github.com/kortix-ai/CompanyOS",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "companyos",
-        "name": "CompanyOS",
-        "github": "https://github.com/kortix-ai/CompanyOS",
-        "description": "AI 네이티브 기업을 위한 오픈소스 운영 체제",
-        "longDescription": "모든 데이터 소스를 연결하고 여러 에이전트를 병렬로 오케스트레이션하여 사내 업무를 자동화하는 오픈소스 플랫폼입니다. 깃 저장소 기반으로 에이전트의 스킬, 메모리, 규칙을 관리할 수 있습니다.",
-        "category": "AI 에이전트",
-        "tags": [
-          "AI 에이전트",
-          "오케스트레이션",
-          "오픈소스"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows",
-          "Web"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://kortix.com",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "Git",
-          "Node.js"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "저장소를 클론하고 필요한 종속성을 설치합니다.",
-          "회사 데이터 소스와 에이전트 스킬을 깃 저장소에 설정합니다.",
-          "웹 인터페이스 또는 웹훅을 통해 에이전트 작업을 시작합니다."
-        ],
-        "examplePrompt": "연결된 데이터 소스를 기반으로 이번 주 고객 피드백 트렌드 요약 보고서를 작성해줘.",
-        "usageNote": "다양한 모델과 연동 가능하며 샌드박스 환경 설정이 필요합니다.",
-        "stars": 20908,
-        "forks": 3487,
-        "starsUpdatedAt": "2026-12-14"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.024Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:44.691Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-14T03:11:48.595Z"
+      "recheckedAt": "2026-12-14T04:06:47.919Z"
     },
     {
       "id": "windmill",
@@ -170,19 +259,19 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
       "tool": {
         "id": "windmill",
         "name": "Windmill",
         "github": "https://github.com/windmill-labs/windmill",
-        "description": "워크플로, 앱, AI 에이전트를 구축할 수 있는 고성능 코드 중심 오픈소스 오케스트레이션 플랫폼입니다.",
-        "longDescription": "파이썬, 타입스크립트 등 다양한 언어로 스크립트를 작성하고 이를 공유 가능한 사용자 인터페이스, API, 크론 잡, AI 에이전트 워크플로로 자동 전환해 주는 플랫폼입니다. 레툴이나 n8n의 오픈소스 대안으로 활용됩니다.",
+        "description": "코드 중심의 고성능 워크플로우 및 AI 에이전트 오케스트레이터",
+        "longDescription": "엔지니어는 Python, TypeScript, Go 등으로 코드를 작성하고 Git으로 동기화하며, 비즈니스 팀은 AI와 시각적 인터페이스를 통해 동일한 플랫폼에서 워크플로우를 구성할 수 있습니다.",
         "category": "업무 자동화",
         "tags": [
-          "워크플로",
-          "업무 자동화",
-          "오케스트레이션"
+          "워크플로우",
+          "오케스트레이션",
+          "AI에이전트"
         ],
         "platforms": [
           "Linux",
@@ -196,25 +285,31 @@
         "website": "https://windmill.dev",
         "featured": 9,
         "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
+        "addedAt": "2026-12-14T04:04:35.998Z",
         "requirements": [
           "Docker",
           "PostgreSQL"
         ],
         "supportedAgents": [],
-        "install": [],
+        "install": [
+          {
+            "title": "Docker로 실행",
+            "command": "docker run --rm -it -p 8000:8000 ghcr.io/windmill-labs/windmill:main",
+            "note": "Windmill 서버를 로컬에서 컨테이너로 실행합니다."
+          }
+        ],
         "usageSteps": [
-          "도커를 통해 Windmill 인스턴스를 실행합니다.",
-          "스크립트나 워크플로 코드를 작성하고 동기화합니다.",
-          "UI를 통해 파이프라인과 AI 에이전트를 조합하여 실행합니다."
+          "Docker를 사용하여 Windmill 서버를 실행합니다.",
+          "웹 대시보드에 접속하여 스크립트 또는 워크플로우를 작성합니다.",
+          "필요한 언어(Python, TS 등)로 로직을 구현하고 API나 UI로 자동 배포합니다."
         ],
         "examplePrompt": "",
-        "usageNote": "고성능 분산 처리를 위해 PostgreSQL 데이터베이스가 필수적입니다.",
-        "stars": 19095,
+        "usageNote": "",
+        "stars": 19096,
         "forks": 1196,
         "starsUpdatedAt": "2026-12-14"
       },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.183Z",
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:40.393Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
@@ -227,7 +322,7 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:44.913Z",
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:43.575Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -237,7 +332,88 @@
         "notes": []
       },
       "recheckAttempts": 1,
-      "recheckedAt": "2026-12-14T03:11:49.242Z"
+      "recheckedAt": "2026-12-14T04:06:48.647Z"
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "github": "https://github.com/weaviate/weaviate",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "weaviate",
+        "name": "Weaviate",
+        "github": "https://github.com/weaviate/weaviate",
+        "description": "구조화된 필터링과 벡터 검색을 지원하는 오픈소스 클라우드 네이티브 벡터 데이터베이스",
+        "longDescription": "객체와 벡터를 모두 저장하여 AI 기반 검색과 RAG 애플리케이션 구축에 최적화되어 있습니다. 높은 확장성과 내결함성을 제공하는 고성능 데이터베이스입니다.",
+        "category": "지식·검색",
+        "tags": [
+          "벡터데이터베이스",
+          "RAG",
+          "의미검색"
+        ],
+        "platforms": [
+          "Web"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://weaviate.io/developers/weaviate/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Docker"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Docker Compose로 실행",
+            "command": "docker compose up -d",
+            "note": "도커 컴포즈 파일을 이용해 Weaviate 인스턴스를 구동합니다."
+          }
+        ],
+        "usageSteps": [
+          "Docker 설정을 완료한 후 컨테이너를 실행합니다.",
+          "클라이언트 SDK를 사용하여 Weaviate에 연결합니다.",
+          "데이터를 임베딩하여 적재하고 벡터 검색 쿼리를 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 16996,
+        "forks": 1453,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:40.563Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:43.841Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      },
+      "recheckAttempts": 1,
+      "recheckedAt": "2026-12-14T04:06:49.363Z"
     },
     {
       "id": "tinycast",
@@ -249,18 +425,20 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
       "tool": {
         "id": "tinycast",
         "name": "Tinycast",
         "github": "https://github.com/abue-ammar/tinycast",
-        "description": "스위프트 기반의 가볍고 빠른 macOS 앱 런처",
-        "longDescription": "SwiftUI와 AppKit을 기반으로 제작되어 전자(Electron) 기반 앱보다 가볍고 빠르며 텔레메트리가 없는 오픈소스 macOS 런처입니다. 레이캐스트(Raycast) 확장 프로그램을 그대로 실행할 수 있는 것이 특징입니다.",
+        "description": "생산성을 위해 설계된 가볍고 빠른 네이티브 macOS 앱 런처.",
+        "longDescription": "SwiftUI와 AppKit으로 제작되어 Electron이나 불필요한 종속성 없이 동작하며, 기존 Raycast 확장 프로그램도 지원하는 고성능 앱 런처입니다.",
         "category": "생산성",
         "tags": [
           "macOS",
-          "앱 런처",
+          "앱런처",
+          "클립보드",
+          "SwiftUI",
           "생산성"
         ],
         "platforms": [
@@ -272,30 +450,31 @@
         "website": "https://tinycast.dev",
         "featured": 9,
         "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
+        "addedAt": "2026-12-14T04:04:35.998Z",
         "requirements": [
-          "macOS"
+          "Apple Silicon Mac",
+          "macOS 26 이상"
         ],
         "supportedAgents": [],
         "install": [
           {
             "title": "Homebrew 설치",
             "command": "brew install --cask tinycast",
-            "note": "Homebrew를 이용해 간편하게 설치합니다."
+            "note": "Homebrew를 통해 Tinycast를 설치합니다."
           }
         ],
         "usageSteps": [
-          "Homebrew 명령어를 사용하여 Tinycast를 설치합니다.",
-          "단축키를 눌러 런처를 호출합니다.",
-          "필요한 명령어 실행이나 확장 프로그램을 활용합니다."
+          "터미널에서 Homebrew 명령어로 설치하거나 DMG 파일을 다운로드합니다.",
+          "앱을 실행하여 단축키로 런처 인터페이스를 호출합니다.",
+          "원하는 명령어 입력이나 Raycast 호환 확장을 추가하여 활용합니다."
         ],
         "examplePrompt": "",
-        "usageNote": "Apple Silicon Mac 및 최신 macOS 환경에 최적화되어 있습니다.",
+        "usageNote": "인텔 맥의 경우 별도의 Homebrew 탭을 통해 설치해야 할 수 있습니다.",
         "stars": 10443,
         "forks": 677,
         "starsUpdatedAt": "2026-12-14"
       },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.341Z",
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:40.853Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
@@ -308,7 +487,7 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:45.186Z",
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:44.076Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -316,9 +495,7 @@
         "freeClaim": "unknown",
         "freeSource": "README claim only — not verified entitlement",
         "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-14T03:11:50.023Z"
+      }
     },
     {
       "id": "snow-shot",
@@ -330,19 +507,21 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
       "tool": {
         "id": "snow-shot",
         "name": "Snow Shot",
         "github": "https://github.com/mg-chao/snow-shot",
-        "description": "스크롤 캡처, 주석 추가, 오프라인 OCR, 화면 녹화를 지원하는 무료 오픈소스 캡처 소프트웨어",
-        "longDescription": "Windows와 macOS를 지원하며 영역 캡처, 스크롤 캡처, 주석 추가, 텍스트 추출(OCR) 등의 기능을 제공하는 화면 캡처 및 녹화 도구입니다. 다양한 생산성 기능을 오프라인 환경에서도 활용할 수 있습니다.",
+        "description": "스크린샷 캡처, 주석 편집, 스크롤 캡처, 오프라인 OCR 및 핀 기능 등을 제공하는 무료 오픈소스 툴.",
+        "longDescription": "Windows와 macOS를 모두 지원하며, 화면의 특정 영역이나 창을 캡처한 뒤 도형, 화살표, 모자이크 등으로 편집하고 텍스트를 추출할 수 있습니다.",
         "category": "생산성",
         "tags": [
           "스크린샷",
+          "화면녹화",
           "OCR",
-          "생산성"
+          "이미지주석",
+          "C++"
         ],
         "platforms": [
           "Windows",
@@ -354,22 +533,30 @@
         "website": "https://snowshot.top",
         "featured": 9,
         "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [],
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Windows 또는 macOS"
+        ],
         "supportedAgents": [],
-        "install": [],
+        "install": [
+          {
+            "title": "GitHub Releases 다운로드",
+            "command": "brew install --cask snow-shot",
+            "note": "macOS의 경우 Homebrew를 통해 설치할 수 있습니다."
+          }
+        ],
         "usageSteps": [
-          "GitHub 릴리스 페이지에서 운영체제에 맞는 설치 파일을 다운로드합니다.",
-          "프로그램을 실행하고 단축키로 캡처 영역을 지정합니다.",
-          "주석 추가나 OCR 텍스트 추출 기능을 활용합니다."
+          "프로그램을 설치 및 실행합니다.",
+          "단축키를 눌러 캡처 영역을 지정하거나 스크롤 캡처를 진행합니다.",
+          "주석 도구로 편집하거나 이미지 핀 기능 및 오프라인 OCR을 사용합니다."
         ],
         "examplePrompt": "",
-        "usageNote": "오프라인 OCR 기능을 사용하려면 전체 버전 설치 패키지가 필요할 수 있습니다.",
-        "stars": 8702,
+        "usageNote": "",
+        "stars": 8703,
         "forks": 593,
         "starsUpdatedAt": "2026-12-14"
       },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.498Z",
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.020Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
@@ -382,85 +569,7 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:45.494Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-14T03:11:50.676Z"
-    },
-    {
-      "id": "linger",
-      "name": "Linger",
-      "github": "https://github.com/simplexai-labs/linger",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "linger",
-        "name": "Linger",
-        "github": "https://github.com/simplexai-labs/linger",
-        "description": "로컬 PC에서 완전히 구동되는 고성능 오픈소스 개인용 AI 에이전트 데스크톱 앱입니다.",
-        "longDescription": "개인용 컴퓨터에서 대형 모델을 효율적으로 구동하여 토큰 비용 없이 프라이버시를 보호하며 작동하는 AI 어시스턴트입니다. 사용자의 맥락을 기억하고 자율적으로 업무를 보조합니다.",
-        "category": "AI 에이전트",
-        "tags": [
-          "AI 에이전트",
-          "로컬 AI",
-          "데스크톱 앱",
-          "오픈소스"
-        ],
-        "platforms": [
-          "macOS",
-          "Windows",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://heylinger.com",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "GPU (12GB 이상 권장)"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "공식 웹사이트 또는 릴리스에서 데스크톱 앱 설치 파일을 다운로드합니다.",
-          "앱을 실행하여 초기 로컬 런타임과 모델 다운로드를 진행합니다.",
-          "채팅 인터페이스를 통해 AI 에이전트에게 업무를 지시합니다."
-        ],
-        "examplePrompt": "로컬 문서 폴더를 검색해서 지난 회의록 요약해줘.",
-        "usageNote": "초기 실행 시 로컬 모델 다운로드로 인해 시간이 다소 소요될 수 있습니다.",
-        "stars": 6868,
-        "forks": 611,
-        "starsUpdatedAt": "2026-12-14"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.697Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:45.768Z",
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:44.436Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -471,62 +580,224 @@
       }
     },
     {
-      "id": "lightdash",
-      "name": "Lightdash",
-      "github": "https://github.com/lightdash/lightdash",
+      "id": "movie-data-capture",
+      "name": "Movie_Data_Capture",
+      "github": "https://github.com/mvdctop/Movie_Data_Capture",
       "license": "확인 필요",
       "status": "pending_review",
       "reasons": [
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
       "tool": {
-        "id": "lightdash",
-        "name": "Lightdash",
-        "github": "https://github.com/lightdash/lightdash",
-        "description": "코드 수준의 속도로 분석 업무를 수행할 수 있는 오픈소스 에이전틱 BI(Business Intelligence) 플랫폼입니다.",
-        "longDescription": "데이터 팀이 정의한 메트릭과 비즈니스 로직을 기반으로 대시보드, AI 에이전트, 데이터 앱을 구축할 수 있는 오픈소스 플랫폼입니다. Git과 CLI를 연동하여 소프트웨어처럼 분석 모델을 버전 관리할 수 있습니다.",
-        "category": "지식·검색",
+        "id": "movie-data-capture",
+        "name": "Movie_Data_Capture",
+        "github": "https://github.com/mvdctop/Movie_Data_Capture",
+        "description": "Plex, Emby, Jellyfin, Kodi 등을 위한 동영상 및 TV 프로그램 메타데이터 자동 스크래퍼.",
+        "longDescription": "정리되지 않은 동영상 파일명을 분석하여 TMDB 등에서 메타데이터를 가져오고, 각 영상 옆에 NFO 파일과 미디어 아트웍을 생성하여 미디어 서버 구성을 돕습니다.",
+        "category": "멀티미디어",
         "tags": [
-          "BI",
-          "데이터 분석",
-          "AI 에이전트",
-          "오픈소스"
+          "미디어서버",
+          "메타데이터",
+          "Plex",
+          "Emby",
+          "Jellyfin"
         ],
         "platforms": [
-          "Linux",
-          "macOS",
           "Windows",
-          "Web"
+          "macOS"
         ],
         "free": true,
         "openSource": false,
         "license": "확인 필요",
-        "website": "https://lightdash.com",
+        "website": "https://www.mvdc.top",
         "featured": 9,
         "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
+        "addedAt": "2026-12-14T04:04:35.998Z",
         "requirements": [
-          "Docker",
-          "Kubernetes",
-          "dbt"
+          "Docker 또는 데스크톱 환경"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Docker 실행",
+            "command": "docker run -d -p 8080:8080 mvdctop/movie_data_capture",
+            "note": "Docker를 통해 NAS나 로컬 환경에 미디어 스크래퍼를 실행합니다."
+          }
+        ],
+        "usageSteps": [
+          "Docker 또는 앱을 통해 서비스를 실행합니다.",
+          "동영상 파일이 위치한 경로를 지정하고 메타데이터 소스를 연결합니다.",
+          "파일 정리 및 NFO 생성 작업을 실행한 후 미디어 서버에서 라이브러리를 스캔합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 7459,
+        "forks": 1352,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.216Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "No GitHub license metadata"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:44.902Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "mixed_or_paid",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      }
+    },
+    {
+      "id": "treesheets",
+      "name": "TreeSheets",
+      "github": "https://github.com/aardappel/treesheets",
+      "license": "Zlib",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "treesheets",
+        "name": "TreeSheets",
+        "github": "https://github.com/aardappel/treesheets",
+        "description": "스프레드시트, 마인드맵, 아웃라이너의 장점을 결합한 계층형 자유 형식 데이터 오가나이저.",
+        "longDescription": "할 일 목록, 브레인스토밍, 일정 관리, 프로젝트 계획 등 복잡한 계층형 데이터를 한눈에 정리하고 관리할 수 있도록 지원하는 직관적인 데스크톱 도구입니다.",
+        "category": "생산성",
+        "tags": [
+          "스프레드시트",
+          "마인드맵",
+          "지식관리",
+          "C++",
+          "데스크톱앱"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": true,
+        "license": "Zlib",
+        "website": "https://strlen.com/treesheets/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "C++ 런타임"
         ],
         "supportedAgents": [],
         "install": [],
         "usageSteps": [
-          "도커 또는 쿠버네티스를 이용해 Self-host 인스턴스를 실행합니다.",
-          "dbt 및 데이터 웨어하우스 컨텍스트를 연결합니다.",
-          "웹 앱이나 슬랙 봇을 통해 자연어로 데이터를 조회하고 시각화합니다."
+          "공식 릴리스에서 다운로드한 압축을 해제하거나 설치 프로그램을 실행합니다.",
+          "새 문서를 열고 표 형태의 계층 구조로 아이디어와 데이터를 입력합니다.",
+          "파일로 저장하여 프로젝트 관리나 지식 베이스로 활용합니다."
         ],
-        "examplePrompt": "지난 분기 지역별 매출 상승 추이를 알려줘.",
-        "usageNote": "dbt 모델과의 연동이 전제되어야 최적의 성능을 발휘합니다.",
-        "stars": 6288,
-        "forks": 815,
+        "examplePrompt": "",
+        "usageNote": "macOS에서는 초기 실행 시 개발자 미확인 앱 관련 보안 경고가 나타날 수 있습니다.",
+        "stars": 3228,
+        "forks": 228,
         "starsUpdatedAt": "2026-12-14"
       },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:42.870Z",
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.435Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스"
+      ],
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:45.311Z",
+      "documentEvidence": {
+        "license": null,
+        "verifiedLicense": null,
+        "licenseSource": "unknown",
+        "freeClaim": "unknown",
+        "freeSource": "README claim only — not verified entitlement",
+        "notes": []
+      }
+    },
+    {
+      "id": "python-seo-analyzer",
+      "name": "python-seo-analyzer",
+      "github": "https://github.com/sethblack/python-seo-analyzer",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "python-seo-analyzer",
+        "name": "python-seo-analyzer",
+        "github": "https://github.com/sethblack/python-seo-analyzer",
+        "description": "사이트 구조 분석, 웹 크롤링, 단어 수 집계 및 기술적 SEO 문제를 진단하는 분석 도구.",
+        "longDescription": "기본적인 사이트 크롤링과 구조 분석 기능뿐만 아니라, AI를 활용하여 콘텐츠의 전문성 신호 및 대화형 참여도를 평가하는 현대적인 SEO 및 GEO(Generative AI Engine Optimization) 도구입니다.",
+        "category": "개발 도구",
+        "tags": [
+          "SEO",
+          "웹크롤링",
+          "파이썬",
+          "분석",
+          "CLI"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.blackseoanalyzer.com/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Python 3",
+          "pipx 또는 pip"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "pipx를 이용한 설치",
+            "command": "pipx install pyseoanalyzer",
+            "note": "파이썬 외부 환경 관리 정책에 맞춰 pipx로 패키지를 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "pipx나 pip를 통해 패키지를 설치합니다.",
+          "터미널에서 분석하고자 하는 웹사이트 URL과 함께 명령어를 실행합니다.",
+          "생성된 SEO 및 콘텐츠 최적화 진단 리포트를 확인합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "macOS 홈브루 파이썬 환경에서는 PEP 668에 따라 pipx 사용이 권장됩니다.",
+        "stars": 1503,
+        "forks": 355,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.600Z",
       "licenseEvidence": {
         "license": null,
         "source": null,
@@ -539,7 +810,7 @@
         "명확히 검증되지 않은 라이선스",
         "오픈소스 또는 무료 조건 미확인"
       ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:45.962Z",
+      "documentEvidenceCheckedAt": "2026-12-14T04:06:45.635Z",
       "documentEvidence": {
         "license": null,
         "verifiedLicense": null,
@@ -547,6 +818,618 @@
         "freeClaim": "unknown",
         "freeSource": "README claim only — not verified entitlement",
         "notes": []
+      }
+    },
+    {
+      "id": "companyos",
+      "name": "CompanyOS",
+      "github": "https://github.com/kortix-ai/CompanyOS",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "companyos",
+        "name": "CompanyOS",
+        "github": "https://github.com/kortix-ai/CompanyOS",
+        "description": "AI 기반 기업 운영을 위한 오픈소스 운영체제입니다.",
+        "longDescription": "데이터 소스를 연결하고, 멀티 에이전트를 오케스트레이션하며, 에이전트의 기술과 메모리를 하나의 깃(Git) 저장소에서 관리할 수 있도록 지원하는 AI 네이티브 기업용 운영체제입니다.",
+        "category": "AI 에이전트",
+        "tags": [
+          "AI 에이전트",
+          "멀티 에이전트",
+          "자동화",
+          "오픈소스"
+        ],
+        "platforms": [
+          "Web",
+          "Linux",
+          "macOS"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://kortix.com",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Git",
+          "Bash"
+        ],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "저장소를 클론합니다.",
+          "필요한 데이터 소스와 에이전트를 설정합니다.",
+          "에이전트 스웜을 실행하여 워크플로우를 자동화합니다."
+        ],
+        "examplePrompt": "회사의 마케팅 데이터를 분석하고 주간 보고서를 작성해줘.",
+        "usageNote": "",
+        "stars": 20908,
+        "forks": 3487,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.771Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ]
+    },
+    {
+      "id": "app-store-compliance",
+      "name": "app-store-compliance",
+      "github": "https://github.com/mjmirza/app-store-compliance",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "app-store-compliance",
+        "name": "app-store-compliance",
+        "github": "https://github.com/mjmirza/app-store-compliance",
+        "description": "앱스토어 및 구글 플레이 거절 원인을 사전에 방지하는 가이드와 검사 도구입니다.",
+        "longDescription": "iOS 및 안드로이드 앱의 거절 패턴, 프라이버시 매니페스트, 최신 규제 마감일을 추적하여 앱 제출 전 미리 검사할 수 있도록 돕는 오픈소스 플레이북입니다.",
+        "category": "개발 도구",
+        "tags": [
+          "앱스토어",
+          "모바일",
+          "컴플라이언스",
+          "개발 도구"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://mjmirza.github.io/app-store-compliance/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Git",
+          "Bash"
+        ],
+        "supportedAgents": [
+          "Claude Code",
+          "GitHub Copilot",
+          "Cursor"
+        ],
+        "install": [
+          {
+            "title": "클론 및 실행",
+            "command": "git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance && bash ~/repositories/app-store-compliance/agent-os/hooks/app-stor",
+            "note": "저장소를 다운로드하고 검사 스크립트를 실행합니다."
+          }
+        ],
+        "usageSteps": [
+          "저장소를 로컬에 복제합니다.",
+          "제공되는 훅(hook) 스크립트를 실행하여 앱을 스캔합니다.",
+          "발견된 규정 위반 항목을 수정합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 11888,
+        "forks": 881,
+        "starsUpdatedAt": "2026-12-14"
+      },
+      "licenseEvidenceCheckedAt": "2026-12-14T04:06:41.928Z",
+      "licenseEvidence": {
+        "license": null,
+        "source": null,
+        "freeEvidence": "unverified",
+        "notes": [
+          "License not verified via SPDX"
+        ]
+      },
+      "recheckReasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ]
+    },
+    {
+      "id": "orama",
+      "name": "orama",
+      "github": "https://github.com/oramasearch/orama",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "orama",
+        "name": "orama",
+        "github": "https://github.com/oramasearch/orama",
+        "description": "브라우저, 서버, 엣지 네트워크에서 작동하는 완전한 전문 검색 엔진 및 RAG 파이프라인입니다.",
+        "longDescription": "전체 텍스트 검색, 벡터 검색, 하이브리드 검색을 지원하며 2kb 미만의 가벼운 용량으로 다양한 환경에서 빠른 검색 기능을 제공하는 자바스크립트/타입스크립트 라이브러리입니다.",
+        "category": "지식·검색",
+        "tags": [
+          "검색 엔진",
+          "벡터 검색",
+          "RAG",
+          "TypeScript"
+        ],
+        "platforms": [
+          "Web",
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://docs.orama.com/docs/orama-js",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Node.js"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "npm 설치",
+            "command": "npm i @orama/orama",
+            "note": "프로젝트에 오라마 패키지를 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "패키지를 설치하거나 CDN을 통해 모듈을 가져옵니다.",
+          "데이터베이스 인스턴스를 생성합니다.",
+          "문서를 삽입하고 검색을 실행합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 10636,
+        "forks": 409,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "get-jobs",
+      "name": "get_jobs",
+      "github": "https://github.com/loks666/get_jobs",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "get-jobs",
+        "name": "get_jobs",
+        "github": "https://github.com/loks666/get_jobs",
+        "description": "주요 구직 플랫폼에서 이력서 자동 지원을 수행하는 AI 구직 보조 도구입니다.",
+        "longDescription": "보스직핀, 전程无忧, 猎聘, 智联招聘 등 중국 주요 구직 플랫폼을 대상으로 이력서 자동 투사 및 구직 활동을 지원하는 스프링 부트 기반 스크립트입니다.",
+        "category": "업무 자동화",
+        "tags": [
+          "구직",
+          "업무 자동화",
+          "이력서",
+          "Java"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://loks666.github.io/get_jobs/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Java",
+          "Spring Boot"
+        ],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "프로젝트 저장소를 클론합니다.",
+          "설정 파일에 구직 플랫폼 계정 정보를 입력합니다.",
+          "스크립트를 실행하여 자동 지원 프로세스를 시작합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 10159,
+        "forks": 1159,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "linger",
+      "name": "linger",
+      "github": "https://github.com/simplexai-labs/linger",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "linger",
+        "name": "linger",
+        "github": "https://github.com/simplexai-labs/linger",
+        "description": "PC에서 완전히 로컬로 실행되는 오픈소스 개인용 AI 에이전트입니다.",
+        "longDescription": "빅테크의 AI 종속에서 벗어나 고성능 로컬 모델과 하드웨어를 최적화하여, 소비급 PC와 맥에서 토큰 비용 없이 안전하게 실행할 수 있는 데스크톱 애플리케이션입니다.",
+        "category": "AI 에이전트",
+        "tags": [
+          "로컬 AI",
+          "AI 에이전트",
+          "데스크톱 앱",
+          "오픈소스"
+        ],
+        "platforms": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://heylinger.com",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "GPU (권장)"
+        ],
+        "supportedAgents": [],
+        "install": [],
+        "usageSteps": [
+          "데스크톱 앱 설치 파일을 다운로드합니다.",
+          "초기 실행 시 로컬 런타임과 모델 다운로드를 완료합니다.",
+          "로컬 환경에서 AI 에이전트와 상호작용합니다."
+        ],
+        "examplePrompt": "내 로컬 문서를 요약하고 오늘 할 일을 정리해줘.",
+        "usageNote": "윈도우 사용 시 서명되지 않은 설치 파일로 인해 스마트스크린 경고가 발생할 수 있습니다.",
+        "stars": 6876,
+        "forks": 611,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "lightdash",
+      "name": "lightdash",
+      "github": "https://github.com/lightdash/lightdash",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "lightdash",
+        "name": "lightdash",
+        "github": "https://github.com/lightdash/lightdash",
+        "description": "코드 기반으로 빠르게 분석을 수행하는 오픈소스 에이전틱 BI 플랫폼입니다.",
+        "longDescription": "컨텍스트 레이어를 통해 지표, 대시보드, AI 에이전트, 데이터 앱을 구축하고 Git, CI, MCP를 연동하여 소프트웨어처럼 분석 작업을 관리할 수 있도록 지원합니다.",
+        "category": "데이터 분석",
+        "tags": [
+          "BI",
+          "데이터 분석",
+          "대시보드",
+          "SQL"
+        ],
+        "platforms": [
+          "Web"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://lightdash.com",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Docker 또는 Kubernetes"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "Docker 실행",
+            "command": "docker run ...",
+            "note": "자체 인프라에서 Lightdash를 실행합니다."
+          }
+        ],
+        "usageSteps": [
+          "Lightdash Cloud에 가입하거나 Docker로 자체 호스팅합니다.",
+          "컨텍스트 레이어에 정의된 지표를 설정합니다.",
+          "대시보드나 AI 에이전트를 통해 데이터를 질의합니다."
+        ],
+        "examplePrompt": "지난 분기 매출 상위 5개 제품을 보여줘.",
+        "usageNote": "",
+        "stars": 6288,
+        "forks": 815,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "yichen-skills",
+      "name": "yichen-skills",
+      "github": "https://github.com/mcncarl/yichen-skills",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "yichen-skills",
+        "name": "yichen-skills",
+        "github": "https://github.com/mcncarl/yichen-skills",
+        "description": "크리에이터를 위한 웹 연구, X 및 위챗 워크플로우를 지원하는 실용적인 에이전트 스킬 모음입니다.",
+        "longDescription": "Claude Code, Codex, Antigravity 등과 연동하여 글쓰기, X 콘텐츠 슬라이싱, 위챗 디지털 자산 캡처, 로컬 데이터 보관 등을 자동화할 수 있는 스킬 모음입니다.",
+        "category": "AI 에이전트",
+        "tags": [
+          "AI 에이전트",
+          "크리에이터",
+          "자동화",
+          "MCP"
+        ],
+        "platforms": [
+          "macOS",
+          "Linux"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://yichen.ai",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Python",
+          "Claude Code 또는 Codex"
+        ],
+        "supportedAgents": [
+          "Claude Code",
+          "Codex",
+          "Antigravity"
+        ],
+        "install": [],
+        "usageSteps": [
+          "저장소에서 필요한 스킬 폴더를 확인합니다.",
+          "에이전트의 스킬 디렉토리에 스킬을 복사합니다.",
+          "명령어를 통해 에이전트 환경에서 기능을 활성화합니다."
+        ],
+        "examplePrompt": "위챗 아티클을 캡처해서 내 로컬 노트에 저장해줘.",
+        "usageNote": "",
+        "stars": 5527,
+        "forks": 3022,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "tdf",
+      "name": "tdf",
+      "github": "https://github.com/DO-SAY-GO/tdf",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "tdf",
+        "name": "tdf",
+        "github": "https://github.com/DO-SAY-GO/tdf",
+        "description": "연구 및 증거 보존을 위해 웹페이지를 휴대용 아카이브로 캡처하는 도구입니다.",
+        "longDescription": "Tree Grower와 Tree Player를 통해 웹페이지를 `.tdf` 형식의 아카이브로 캡처하고 오프라인에서 정확하게 재생하여 디지털 보존과 연구를 돕는 다중 브라우저 아키텍처 도구입니다.",
+        "category": "지식·검색",
+        "tags": [
+          "웹 아카이브",
+          "디지털 보존",
+          "오프라인",
+          "연구 도구"
+        ],
+        "platforms": [
+          "macOS",
+          "Linux",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://trees.dosaygo.com/go/gh-tdf-about?to=buy",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Bash 또는 PowerShell"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "macOS / Linux 설치",
+            "command": "curl -fsSL https://trees.dosaygo.com/install.sh | bash",
+            "note": "유닉스 계열 시스템에 TDF를 설치합니다."
+          },
+          {
+            "title": "Windows 설치",
+            "command": "irm https://trees.dosaygo.com/install.ps1 | iex",
+            "note": "파워쉘을 통해 윈도우에 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "설치 스크립트를 실행하여 도구를 설치합니다.",
+          "Tree Grower를 사용해 필요한 웹페이지를 아카이브로 캡처합니다.",
+          "Tree Player로 저장된 `.tdf` 파일을 열어 오프라인에서 확인합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 3909,
+        "forks": 147,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "wppconnect",
+      "name": "wppconnect",
+      "github": "https://github.com/wppconnect-team/wppconnect",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "wppconnect",
+        "name": "wppconnect",
+        "github": "https://github.com/wppconnect-team/wppconnect",
+        "description": "Puppeteer를 기반으로 Node.js 및 TypeScript에서 왓섭(WhatsApp) 웹을 자동화하는 라이브러리입니다.",
+        "longDescription": "세션 관리, 메시지 송수신, 미디어 처리 및 챗봇 구축을 지원하며 WPPConnect 생태계의 일부로서 왓섭 웹 제어를 간편하게 구현할 수 있는 오픈소스 라이브러리입니다.",
+        "category": "업무 자동화",
+        "tags": [
+          "WhatsApp",
+          "챗봇",
+          "자동화",
+          "Node.js",
+          "TypeScript"
+        ],
+        "platforms": [
+          "Linux",
+          "macOS",
+          "Windows"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://wppconnect.io/wppconnect/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Node.js"
+        ],
+        "supportedAgents": [],
+        "install": [
+          {
+            "title": "npm 설치",
+            "command": "npm i @wppconnect-team/wppconnect",
+            "note": "프로젝트에 왓섭 커넥트 패키지를 설치합니다."
+          }
+        ],
+        "usageSteps": [
+          "패키지를 프로젝트에 설치합니다.",
+          "클라이언트를 초기화하고 QR 코드를 스캔하여 세션을 연결합니다.",
+          "메시지 수신 리스너를 등록하거나 메시지 전송 로직을 작성합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 3557,
+        "forks": 601,
+        "starsUpdatedAt": "2026-12-14"
+      }
+    },
+    {
+      "id": "obsidian-ai-orange-book",
+      "name": "obsidian-ai-orange-book",
+      "github": "https://github.com/alchaincyf/obsidian-ai-orange-book",
+      "license": "확인 필요",
+      "status": "pending_review",
+      "reasons": [
+        "명확히 검증되지 않은 라이선스",
+        "오픈소스 또는 무료 조건 미확인"
+      ],
+      "checkedAt": "2026-12-14T04:06:39.002Z",
+      "sourceRun": "2026-12-14T13",
+      "tool": {
+        "id": "obsidian-ai-orange-book",
+        "name": "obsidian-ai-orange-book",
+        "github": "https://github.com/alchaincyf/obsidian-ai-orange-book",
+        "description": "Obsidian과 Claude Code를 결합하여 AI 기반의 두 번째 브레인을 구축하는 가이드 북입니다.",
+        "longDescription": "정보 무덤이 되기 쉬운 노트 앱의 한계를 극복하고, AI 시대에 맞게 개인 지식 관리 시스템을 제로베이스에서 설계하고 구축하는 방법을 다룬 오픈소스 가이드 전자책입니다.",
+        "category": "교육·학습",
+        "tags": [
+          "Obsidian",
+          "지식 관리",
+          "가이드북",
+          "AI 튜토리얼"
+        ],
+        "platforms": [
+          "Web"
+        ],
+        "free": true,
+        "openSource": false,
+        "license": "확인 필요",
+        "website": "https://www.huasheng.ai/orange-books/obsidian-ai/",
+        "featured": 9,
+        "added": "2026-12-14",
+        "addedAt": "2026-12-14T04:04:35.998Z",
+        "requirements": [
+          "Obsidian",
+          "Claude Code"
+        ],
+        "supportedAgents": [
+          "Claude Code"
+        ],
+        "install": [],
+        "usageSteps": [
+          "온라인 가이드 웹사이트에 접속합니다.",
+          "설정 및 아키텍처 장을 참고하여 Obsidian 볼트를 구성합니다.",
+          "Claude Code를 연동하여 AI 기반 지식 관리를 시작합니다."
+        ],
+        "examplePrompt": "",
+        "usageNote": "",
+        "stars": 1525,
+        "forks": 139,
+        "starsUpdatedAt": "2026-12-14"
       }
     },
     {
@@ -633,78 +1516,6 @@
       }
     },
     {
-      "id": "treesheets",
-      "name": "TreeSheets",
-      "github": "https://github.com/aardappel/treesheets",
-      "license": "Zlib",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "treesheets",
-        "name": "TreeSheets",
-        "github": "https://github.com/aardappel/treesheets",
-        "description": "아웃라인, 마인드맵, 스프레드시트를 대체하는 계층형 프리폼 데이터 조직화 및 생산성 도구입니다.",
-        "longDescription": "할 일 목록, 프로젝트 관리, 브레인스토밍 등 복잡하고 계층적인 데이터를 한눈에 정리할 수 있도록 설계된 독창적인 계층형 스프레드시트 애플리케이션입니다.",
-        "category": "생산성",
-        "tags": [
-          "스프레드시트",
-          "마인드맵",
-          "생산성",
-          "오픈소스"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": true,
-        "license": "Zlib",
-        "website": "https://strlen.com/treesheets/",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "GitHub 릴리스 페이지에서 운영체제별 빌드 버전을 다운로드합니다.",
-          "프로그램을 실행하고 새로운 계층형 문서를 생성합니다.",
-          "표 형식이나 트리 구조로 아이디어와 할 일을 정리합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "macOS에서는 최초 실행 시 보안 설정에서 열기 허용이 필요할 수 있습니다.",
-        "stars": 3228,
-        "forks": 228,
-        "starsUpdatedAt": "2026-12-14"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:43.205Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-14T03:11:46.595Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      }
-    },
-    {
       "id": "nao",
       "name": "Nao",
       "github": "https://github.com/getnao/nao",
@@ -781,156 +1592,6 @@
         "freeSource": "README claim only — not verified entitlement",
         "notes": []
       }
-    },
-    {
-      "id": "app-store-compliance",
-      "name": "App Store Compliance",
-      "github": "https://github.com/mjmirza/app-store-compliance",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "app-store-compliance",
-        "name": "App Store Compliance",
-        "github": "https://github.com/mjmirza/app-store-compliance",
-        "description": "앱스토어 및 구글 플레이 거부 패턴과 규정 준수를 미리 진단하는 가이드 및 에이전트 도구입니다.",
-        "longDescription": "iOS 및 안드로이드 앱의 스토어 거부 원인을 사전 검사하고, 프라이버시 매니페스트 및 글로벌 규제(GDPR, COPPA 등) 준수를 돕는 오픈소스 플레이북입니다. Claude Code 및 다양한 AI 코딩 에이전트와 연동하여 커스텀 스킬로 활용할 수 있습니다.",
-        "category": "개발 도구",
-        "tags": [
-          "앱스토어",
-          "규정준수",
-          "AI에이전트",
-          "모바일",
-          "보안"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://mjmirza.github.io/app-store-compliance/",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "git",
-          "bash"
-        ],
-        "supportedAgents": [
-          "Claude Code",
-          "Codex",
-          "Gemini CLI",
-          "GitHub Copilot",
-          "Cursor"
-        ],
-        "install": [
-          {
-            "title": "저장소 복제 및 스크립트 실행",
-            "command": "git clone https://github.com/mjmirza/app-store-compliance ~/repositories/app-store-compliance && bash ~/repositories/app-store-compliance/agent-os/hooks/app-stor",
-            "note": "코드를 수정하지 않고 안전하게 로컬에서 정책 위반 항목을 스캔합니다."
-          }
-        ],
-        "usageSteps": [
-          "저장소를 로컬에 클론합니다.",
-          "제공되는 훅 및 스크립트를 실행하여 앱 코드를 스캔합니다.",
-          "발견된 거부 위험 패턴 및 개인정보 처리에 대한 권장 조치를 확인합니다."
-        ],
-        "examplePrompt": "이 프로젝트의 코드가 앱스토어 심사 가이드라인을 준수하는지 검사해줘.",
-        "usageNote": "",
-        "stars": 11887,
-        "forks": 881,
-        "starsUpdatedAt": "2026-12-14"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:43.532Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ]
-    },
-    {
-      "id": "get-jobs",
-      "name": "Get Jobs",
-      "github": "https://github.com/loks666/get_jobs",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.994Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "get-jobs",
-        "name": "Get Jobs",
-        "github": "https://github.com/loks666/get_jobs",
-        "description": "주요 구직 플랫폼에서 이력서 자동 제출 및 채용 정보를 분석하는 AI 구직 보조 도구입니다.",
-        "longDescription": "중국 주요 구직 및 채용 플랫폼을 대상으로 이력서 자동 송신과 채용 공고 수집을 지원하는 자동화 스크립트입니다. AI 분석 기능을 결합하여 구직 활동의 반복 업무를 줄여줍니다.",
-        "category": "업무 자동화",
-        "tags": [
-          "업무자동화",
-          "채용",
-          "이력서",
-          "AI에이전트",
-          "Spring Boot"
-        ],
-        "platforms": [
-          "Web",
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://loks666.github.io/get_jobs/",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "Java",
-          "Next.js"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "프로젝트 저장소에서 최신 버전을 다운로드합니다.",
-          "설정 파일에 구직 플랫폼 계정 정보를 입력합니다.",
-          "이력서 템플릿과 타겟 직무를 설정한 뒤 자동 지원을 시작합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "타겟 플랫폼의 약관 및 이용 정책을 준수하여 사용해야 합니다.",
-        "stars": 10155,
-        "forks": 1159,
-        "starsUpdatedAt": "2026-12-14"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-14T03:11:43.686Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ]
     },
     {
       "id": "xonsh",
@@ -1112,120 +1773,6 @@
       }
     },
     {
-      "id": "movie-data-capture",
-      "name": "Movie Data Capture",
-      "github": "https://github.com/mvdctop/Movie_Data_Capture",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.995Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "movie-data-capture",
-        "name": "Movie Data Capture",
-        "github": "https://github.com/mvdctop/Movie_Data_Capture",
-        "description": "동영상 파일의 메타데이터를 자동 수집하고 NFO 파일과 미디어 아트워크를 정리해주는 도구입니다.",
-        "longDescription": "정리되지 않은 영화 및 TV 프로그램 파일명을 TMDB 정보와 대조하여 올바른 제목으로 매칭하고, Plex, Emby, Jellyfin 등의 미디어 서버에서 인식할 수 있는 XML `.nfo` 파일과 아트워크를 생성해주는 미디어 정리 도구입니다.",
-        "category": "개인 도구",
-        "tags": [
-          "미디어",
-          "메타데이터",
-          "Plex",
-          "Jellyfin",
-          "Docker"
-        ],
-        "platforms": [
-          "Windows",
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.mvdc.top",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "Docker"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "도커 또는 데스크톱 애플리케이션을 통해 프로그램을 실행합니다.",
-          "정리할 미디어 폴더 경로와 TMDB API 키 등을 설정합니다.",
-          "파일 스캔 및 메타데이터 자동 다운로드를 실행하여 라이브러리를 정돈합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 7459,
-        "forks": 1353,
-        "starsUpdatedAt": "2026-12-14"
-      }
-    },
-    {
-      "id": "yichen-skills",
-      "name": "Yichen Skills",
-      "github": "https://github.com/mcncarl/yichen-skills",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.995Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "yichen-skills",
-        "name": "Yichen Skills",
-        "github": "https://github.com/mcncarl/yichen-skills",
-        "description": "클로드 코드 및 코덱스 등 AI 에이전트 환경에서 웹 연구와 소셜 미디어 워크플로우를 수행하는 스킬 모음입니다.",
-        "longDescription": "글쓰기, X(구 트위터) 콘텐츠 슬라이싱, 초안 발행, 위챗 디지털 자산 캡처 및 로컬 데이터 볼트 관리를 AI 에이전트가 직접 수행할 수 있도록 돕는 실용적인 에이전트 스킬 컬렉션입니다.",
-        "category": "AI 에이전트",
-        "tags": [
-          "AI에이전트",
-          "Claude Code",
-          "자동화",
-          "웹크롤링",
-          "MCP"
-        ],
-        "platforms": [
-          "macOS",
-          "Linux"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://yichen.ai",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "Python",
-          "git"
-        ],
-        "supportedAgents": [
-          "Claude Code",
-          "Codex",
-          "Antigravity"
-        ],
-        "install": [],
-        "usageSteps": [
-          "AI 에이전트 환경에 필요한 스킬 저장소를 클론합니다.",
-          "에이전트 설정 파일에 해당 스킬 경로를 등록합니다.",
-          "에이전트에게 콘텐츠 작성 및 발행 작업을 요청합니다."
-        ],
-        "examplePrompt": "이 웹사이트의 최신 트렌드를 조사해서 X 초안 글로 작성해줘.",
-        "usageNote": "",
-        "stars": 5526,
-        "forks": 3022,
-        "starsUpdatedAt": "2026-12-14"
-      }
-    },
-    {
       "id": "rudder-server",
       "name": "RudderStack",
       "github": "https://github.com/rudderlabs/rudder-server",
@@ -1333,68 +1880,6 @@
         "usageNote": "",
         "stars": 4004,
         "forks": 126,
-        "starsUpdatedAt": "2026-12-14"
-      }
-    },
-    {
-      "id": "wppconnect",
-      "name": "WPPConnect",
-      "github": "https://github.com/wppconnect-team/wppconnect",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-14T03:11:40.995Z",
-      "sourceRun": "2026-12-14T12",
-      "tool": {
-        "id": "wppconnect",
-        "name": "WPPConnect",
-        "github": "https://github.com/wppconnect-team/wppconnect",
-        "description": "Node.js와 TypeScript 환경에서 Puppeteer를 활용해 왓츠앱 웹을 제어하고 봇을 구축하는 라이브러리입니다.",
-        "longDescription": "왓츠앱 웹(WhatsApp Web)의 세션을 관리하고, 메시지 송수신, 미디어 처리 및 자동화 챗봇을 만들 수 있는 오픈소스 자동화 라이브러리입니다. WPPConnect 생태계의 핵심 부품으로 제공됩니다.",
-        "category": "업무 자동화",
-        "tags": [
-          "WhatsApp",
-          "챗봇",
-          "Node.js",
-          "TypeScript",
-          "자동화"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://wppconnect.io/wppconnect/",
-        "featured": 9,
-        "added": "2026-12-14",
-        "addedAt": "2026-12-14T03:09:39.990Z",
-        "requirements": [
-          "Node.js",
-          "Puppeteer"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "패키지 설치",
-            "command": "npm install @wppconnect-team/wppconnect",
-            "note": "프로젝트에 왓츠앱 연결 라이브러리를 추가합니다."
-          }
-        ],
-        "usageSteps": [
-          "프로젝트에 패키지를 설치하고 TypeScript 환경을 설정합니다.",
-          "클라이언트 인스턴스를 생성하고 QR 코드를 스캔하여 왓츠앱 웹에 로그인합니다.",
-          "메시지 수신 이벤트 리스너를 등록하여 자동화 응답 로직을 구현합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "왓츠앱 정책 및 업데이트에 따라 패키지 버전을 주기적으로 확인해야 합니다.",
-        "stars": 3557,
-        "forks": 601,
         "starsUpdatedAt": "2026-12-14"
       }
     },
@@ -3722,89 +4207,6 @@
       "recheckedAt": "2026-12-13T23:07:45.018Z"
     },
     {
-      "id": "meilisearch",
-      "name": "Meilisearch",
-      "github": "https://github.com/meilisearch/meilisearch",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-13T23:07:18.809Z",
-      "sourceRun": "2026-12-14T08",
-      "tool": {
-        "id": "meilisearch",
-        "name": "Meilisearch",
-        "github": "https://github.com/meilisearch/meilisearch",
-        "description": "AI 기반 하이브리드 검색을 지원하는 초고속 검색 엔진 API입니다.",
-        "longDescription": "Meilisearch는 웹사이트와 애플리케이션에 쉽게 통합할 수 있는 빠르고 관련성 높은 전문, 시맨틱, 하이브리드 검색 엔진입니다. 오타 허용 및 실시간 검색 기능을 제공합니다.",
-        "category": "지식·검색",
-        "tags": [
-          "검색 엔진",
-          "하이브리드 검색",
-          "벡터 검색"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.meilisearch.com",
-        "featured": 9,
-        "added": "2026-12-13",
-        "addedAt": "2026-12-13T23:04:41.663Z",
-        "requirements": [
-          "Docker"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "Docker로 실행",
-            "command": "docker run -it --rm -p 7700:7700 -v $(pwd)/meili_data:/meili_data getmeili/meilisearch:v1.11",
-            "note": "Docker를 이용해 로컬 환경에 Meilisearch 인스턴스를 실행합니다."
-          }
-        ],
-        "usageSteps": [
-          "도커 명령어로 Meilisearch 컨테이너를 실행합니다.",
-          "http://localhost:7700 에 접속하여 API가 정상 작동하는지 확인합니다.",
-          "API를 통해 문서를 인덱싱하고 검색을 수행합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 60208,
-        "forks": 2822,
-        "starsUpdatedAt": "2026-12-13"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-13T23:07:20.233Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-13T23:07:24.065Z",
-      "documentEvidence": {
-        "license": "MIT",
-        "verifiedLicense": null,
-        "licenseSource": "LICENSE header only, unverified",
-        "freeClaim": "claimed_free",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-13T23:07:52.863Z"
-    },
-    {
       "id": "directus",
       "name": "Directus",
       "github": "https://github.com/directus/directus",
@@ -4460,63 +4862,6 @@
         "usageNote": "",
         "stars": 1744,
         "forks": 1207,
-        "starsUpdatedAt": "2026-12-13"
-      }
-    },
-    {
-      "id": "obsidian-ai-orange-book",
-      "name": "Obsidian + Claude Code",
-      "github": "https://github.com/alchaincyf/obsidian-ai-orange-book",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-13T22:06:41.348Z",
-      "sourceRun": "2026-12-14T07",
-      "tool": {
-        "id": "obsidian-ai-orange-book",
-        "name": "Obsidian + Claude Code",
-        "github": "https://github.com/alchaincyf/obsidian-ai-orange-book",
-        "description": "Obsidian과 Claude Code를 결합하여 AI 기반의 두 번째 뇌(개인 지식 관리 시스템)를 구축하는 가이드북입니다.",
-        "longDescription": "정보 무덤이 된 노트 앱을 탈피하여, Markdown 기반으로 AI가 기억하고 관리하는 차세대 지식 관리 시스템 구축 방법론과 실전 튜토리얼을 제공합니다.",
-        "category": "교육·학습",
-        "tags": [
-          "Obsidian",
-          "지식 관리",
-          "가이드",
-          "Markdown",
-          "eBook"
-        ],
-        "platforms": [
-          "Web",
-          "macOS",
-          "Linux",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.huasheng.ai/orange-books/obsidian-ai/",
-        "featured": 9,
-        "added": "2026-12-13",
-        "addedAt": "2026-12-13T22:04:35.521Z",
-        "requirements": [
-          "Obsidian",
-          "Claude Code"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "온라인 가이드 웹사이트에 접속합니다.",
-          "Obsidian 및 Claude Code 설치 가이드를 확인합니다.",
-          "볼트 구조를 설계하고 AI 연동 설정을 적용합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 1525,
-        "forks": 139,
         "starsUpdatedAt": "2026-12-13"
       }
     },
@@ -21274,84 +21619,6 @@
       }
     },
     {
-      "id": "elasticsearch",
-      "name": "Elasticsearch",
-      "github": "https://github.com/elastic/elasticsearch",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-11T23:07:07.360Z",
-      "sourceRun": "2026-12-12T08",
-      "tool": {
-        "id": "elasticsearch",
-        "name": "Elasticsearch",
-        "github": "https://github.com/elastic/elasticsearch",
-        "description": "속도와 연관성에 최적화된 분산 검색 및 분석 엔진이자 벡터 데이터베이스입니다.",
-        "longDescription": "방대한 데이터셋에 대한 실시간 검색, 벡터 검색, 그리고 생성형 AI 애플리케이션 연동을 지원하는 분산 검색 엔진입니다. 로그 분석, 전문 검색, RAG(검색 증강 생성) 등 다양한 인프라 환경에서 널리 활용됩니다.",
-        "category": "지식·검색",
-        "tags": [
-          "검색엔진",
-          "벡터데이터베이스",
-          "분산시스템"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows",
-          "Web"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.elastic.co/products/elasticsearch",
-        "featured": 9,
-        "added": "2026-12-11",
-        "addedAt": "2026-12-11T23:04:38.199Z",
-        "requirements": [
-          "Java"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "로컬 환경 또는 Docker를 통해 Elasticsearch 인스턴스를 실행합니다.",
-          "생성된 API 키와 설정을 환경 변수 파일에 반영합니다.",
-          "REST API 또는 클라이언트 라이브러리를 통해 데이터 인덱싱 및 검색을 수행합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "로컬 테스트 시 기본 인증 및 보안 설정에 유의해야 합니다.",
-        "stars": 79489,
-        "forks": 26256,
-        "starsUpdatedAt": "2026-12-11"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-11T23:07:08.178Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-11T23:07:11.925Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      },
-      "recheckAttempts": 1,
-      "recheckedAt": "2026-12-11T23:07:15.648Z"
-    },
-    {
       "id": "void",
       "name": "Void",
       "github": "https://github.com/voideditor/void",
@@ -21360,169 +21627,6 @@
       "reasons": [],
       "checkedAt": "2026-12-11T23:07:07.361Z",
       "sourceRun": "2026-12-12T08"
-    },
-    {
-      "id": "weaviate",
-      "name": "Weaviate",
-      "github": "https://github.com/weaviate/weaviate",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-11T23:07:07.361Z",
-      "sourceRun": "2026-12-12T08",
-      "tool": {
-        "id": "weaviate",
-        "name": "Weaviate",
-        "github": "https://github.com/weaviate/weaviate",
-        "description": "구조화된 필터링과 벡터 검색을 결합하여 고성능 시맨틱 검색을 지원하는 오픈소스 벡터 데이터베이스입니다.",
-        "longDescription": "클라우드 네이티브 아키텍처 기반으로 객체와 벡터를 동시에 저장하며, 결함 허용성과 확장성이 뛰어난 벡터 데이터베이스입니다. RAG 및 생성형 AI 애플리케이션 구축에 최적화되어 있습니다.",
-        "category": "데이터베이스",
-        "tags": [
-          "벡터데이터베이스",
-          "시맨틱검색",
-          "RAG",
-          "머신러닝",
-          "Go"
-        ],
-        "platforms": [
-          "Linux",
-          "macOS",
-          "Windows",
-          "Web"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://weaviate.io/developers/weaviate/",
-        "featured": 9,
-        "added": "2026-12-11",
-        "addedAt": "2026-12-11T23:04:38.199Z",
-        "requirements": [
-          "Docker",
-          "Kubernetes"
-        ],
-        "supportedAgents": [],
-        "install": [],
-        "usageSteps": [
-          "Docker 또는 Kubernetes를 이용해 Weaviate 인스턴스를 실행합니다.",
-          "클라이언트 SDK를 통해 스키마를 정의하고 임베딩 데이터를 적재합니다.",
-          "벡터 유사도 검색 및 하이브리드 검색 쿼리를 실행합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 16992,
-        "forks": 1448,
-        "starsUpdatedAt": "2026-12-11"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-11T23:07:09.485Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-11T23:07:13.286Z",
-      "documentEvidence": {
-        "license": null,
-        "verifiedLicense": null,
-        "licenseSource": "unknown",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      }
-    },
-    {
-      "id": "orama",
-      "name": "Orama",
-      "github": "https://github.com/oramasearch/orama",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-11T23:07:07.361Z",
-      "sourceRun": "2026-12-12T08",
-      "tool": {
-        "id": "orama",
-        "name": "Orama",
-        "github": "https://github.com/oramasearch/orama",
-        "description": "브라우저, 서버, 엣지 네트워크에서 작동하는 초고속 전문(Full-text) 및 벡터 하이브리드 검색 엔진입니다.",
-        "longDescription": "가벼운 용량으로 클라이언트와 서버 환경 모두에서 동작하는 검색 및 RAG 파이프라인 엔진입니다. 타입스크립트 기반으로 작성되었으며 오타 교정, 다국어 스테밍, 플러그인 시스템을 지원합니다.",
-        "category": "지식·검색",
-        "tags": [
-          "검색엔진",
-          "TypeScript",
-          "벡터검색",
-          "RAG",
-          "JavaScript"
-        ],
-        "platforms": [
-          "Web",
-          "Linux",
-          "macOS",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://docs.orama.com/docs/orama-js",
-        "featured": 9,
-        "added": "2026-12-11",
-        "addedAt": "2026-12-11T23:04:38.199Z",
-        "requirements": [
-          "Node.js"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "npm을 이용한 설치",
-            "command": "npm i @orama/orama",
-            "note": "프로젝트 환경에 Orama 패키지를 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "npm 명령어로 패키지를 설치합니다.",
-          "애플리케이션 코드에서 Orama 인스턴스를 생성하고 스키마를 정의합니다.",
-          "문서를 삽입하고 검색 함수를 호출하여 결과를 가져옵니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 10633,
-        "forks": 409,
-        "starsUpdatedAt": "2026-12-11"
-      },
-      "licenseEvidenceCheckedAt": "2026-12-11T23:07:09.892Z",
-      "licenseEvidence": {
-        "license": null,
-        "source": null,
-        "freeEvidence": "unverified",
-        "notes": [
-          "License not verified via SPDX"
-        ]
-      },
-      "recheckReasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "documentEvidenceCheckedAt": "2026-12-11T23:07:13.990Z",
-      "documentEvidence": {
-        "license": "Apache-2.0",
-        "verifiedLicense": null,
-        "licenseSource": "LICENSE header only, unverified",
-        "freeClaim": "unknown",
-        "freeSource": "README claim only — not verified entitlement",
-        "notes": []
-      }
     },
     {
       "id": "ravendb",
@@ -21579,125 +21683,6 @@
         "usageNote": "",
         "stars": 4038,
         "forks": 880,
-        "starsUpdatedAt": "2026-12-11"
-      }
-    },
-    {
-      "id": "tdf",
-      "name": "TDF (Tree Document Format)",
-      "github": "https://github.com/DO-SAY-GO/tdf",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-11T23:07:07.361Z",
-      "sourceRun": "2026-12-12T08",
-      "tool": {
-        "id": "tdf",
-        "name": "TDF (Tree Document Format)",
-        "github": "https://github.com/DO-SAY-GO/tdf",
-        "description": "연구 및 증거 보존을 위해 웹페이지를 휴대용 아카이브로 캡처하는 도구입니다.",
-        "longDescription": "Tree Grower를 통해 웹페이지를 휴대용 `.tdf` 아카이브로 캡처하고, 무료 Tree Player를 통해 오프라인에서 안전하게 재생 및 열람할 수 있습니다.",
-        "category": "지식·검색",
-        "tags": [
-          "아카이브",
-          "웹 스크랩",
-          "디지털 보존",
-          "CLI"
-        ],
-        "platforms": [
-          "macOS",
-          "Linux",
-          "Windows"
-        ],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://trees.dosaygo.com/go/gh-tdf-about?to=buy",
-        "featured": 9,
-        "added": "2026-12-11",
-        "addedAt": "2026-12-11T23:04:38.199Z",
-        "requirements": [],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "macOS / Linux 설치",
-            "command": "curl -fsSL https://trees.dosaygo.com/install.sh | bash",
-            "note": "셸 스크립트를 통해 설치합니다."
-          },
-          {
-            "title": "Windows 설치",
-            "command": "irm https://trees.dosaygo.com/install.ps1 | iex",
-            "note": "PowerShell을 통해 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "설치 스크립트를 실행하여 TDF 도구를 설치합니다.",
-          "Tree Grower를 사용하여 필요한 웹페이지를 아카이브로 캡처합니다.",
-          "Tree Player로 저장된 `.tdf` 파일을 열어 오프라인에서 확인합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 3909,
-        "forks": 147,
-        "starsUpdatedAt": "2026-12-11"
-      }
-    },
-    {
-      "id": "python-seo-analyzer",
-      "name": "Python SEO Analyzer",
-      "github": "https://github.com/sethblack/python-seo-analyzer",
-      "license": "확인 필요",
-      "status": "pending_review",
-      "reasons": [
-        "명확히 검증되지 않은 라이선스",
-        "오픈소스 또는 무료 조건 미확인"
-      ],
-      "checkedAt": "2026-12-11T23:07:07.361Z",
-      "sourceRun": "2026-12-12T08",
-      "tool": {
-        "id": "python-seo-analyzer",
-        "name": "Python SEO Analyzer",
-        "github": "https://github.com/sethblack/python-seo-analyzer",
-        "description": "사이트 구조를 분석하고 기술적 SEO 이슈를 진단하는 파이썬 기반 도구입니다.",
-        "longDescription": "전통적인 크롤링 및 구조 분석 외에도 AI를 활용해 콘텐츠의 전문성 신호, 대화형 참여도, 교차 플랫폼 존재감을 종합 평가하는 SEO 및 GEO 분석 도구입니다.",
-        "category": "개발 도구",
-        "tags": [
-          "SEO",
-          "Python",
-          "웹 크롤러",
-          "분석"
-        ],
-        "platforms": [],
-        "free": true,
-        "openSource": false,
-        "license": "확인 필요",
-        "website": "https://www.blackseoanalyzer.com/",
-        "featured": 9,
-        "added": "2026-12-11",
-        "addedAt": "2026-12-11T23:04:38.199Z",
-        "requirements": [
-          "Python"
-        ],
-        "supportedAgents": [],
-        "install": [
-          {
-            "title": "PIP 설치",
-            "command": "pip install pyseoanalyzer",
-            "note": "PyPI를 통해 패키지를 설치합니다."
-          }
-        ],
-        "usageSteps": [
-          "pip 또는 pipx를 사용하여 패키지를 설치합니다.",
-          "명령줄 인터페이스를 통해 분석할 웹사이트 URL을 지정합니다.",
-          "출력된 기술적 SEO 및 AI 최적화 진단 리포트를 확인합니다."
-        ],
-        "examplePrompt": "",
-        "usageNote": "",
-        "stars": 1503,
-        "forks": 355,
         "starsUpdatedAt": "2026-12-11"
       }
     },
