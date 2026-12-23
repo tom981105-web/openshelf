@@ -1,5 +1,113 @@
 [
   {
+    "id": "knowledge-manager",
+    "name": "knowledge-manager",
+    "github": "https://github.com/treylom/knowledge-manager",
+    "description": "글, 영상, PDF, HWP 문서를 Obsidian 노트로 요약하고 출처와 함께 찾아주는 Claude Code 플러그인입니다.",
+    "longDescription": "다양한 형태의 학습 자료와 문서를 파싱하여 Obsidian 볼트에 링크된 노트 형태로 깔끔하게 정리해 줍니다. SQLite FTS5 기반의 검색을 통해 필요할 때 출처와 함께 정확하게 정보를 되찾을 수 있습니다.",
+    "category": "지식·검색",
+    "tags": [
+      "Obsidian",
+      "지식관리",
+      "PDF",
+      "HWP",
+      "플러그인"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "MIT",
+    "website": "https://github.com/treylom/knowledge-manager",
+    "featured": 9,
+    "added": "2026-12-23",
+    "addedAt": "2026-12-23T18:04:39.518Z",
+    "requirements": [
+      "Python",
+      "Claude Code"
+    ],
+    "supportedAgents": [
+      "Claude Code"
+    ],
+    "install": [
+      {
+        "title": "플러그인 추가",
+        "command": "/plugin marketplace add treylom/knowledge-manager",
+        "note": "마켓플레이스에 플러그인 저장소를 추가합니다."
+      },
+      {
+        "title": "플러그인 설치",
+        "command": "/plugin install km@knowledge-manager",
+        "note": "Claude Code 환경에 플러그인을 설치합니다."
+      },
+      {
+        "title": "초기 설정",
+        "command": "/km:setup",
+        "note": "볼트 경로 및 도구 연결을 설정합니다."
+      }
+    ],
+    "usageSteps": [
+      "Claude Code 환경에서 플러그인 추가 및 설치 명령어를 실행합니다.",
+      "/km:setup 명령어로 Obsidian 볼트 경로와 프로필을 설정합니다.",
+      "정리하고 싶은 문서나 링크를 전달하여 노트를 자동 생성합니다."
+    ],
+    "examplePrompt": "이 PDF 논문 파일을 읽고 핵심 내용을 Obsidian 볼트에 노트로 정리해줘.",
+    "usageNote": "Windows 경로 설정 시 역슬래시 대신 슬래시를 사용해야 합니다.",
+    "stars": 288,
+    "forks": 55,
+    "starsUpdatedAt": "2026-12-23"
+  },
+  {
+    "id": "gradient",
+    "name": "gradient",
+    "github": "https://github.com/wavelens/gradient",
+    "description": "내장 바이너리 캐시를 지원하는 Nix 및 NixOS 전용 셀프 호스팅 지속적 통합(CI) 도구입니다.",
+    "longDescription": "Nix 플래크를 워커 풀에서 평가하고 빌드하며, 평가가 진행되는 동안에도 빌드를 시작하여 내장된 바이너리 캐시를 통해 결과를 빠르게 제공합니다.",
+    "category": "개발 운영",
+    "tags": [
+      "CI",
+      "NixOS",
+      "셀프호스팅",
+      "바이너리캐시",
+      "Rust"
+    ],
+    "platforms": [
+      "Linux"
+    ],
+    "free": true,
+    "openSource": true,
+    "license": "AGPL-3.0",
+    "website": "https://gradient.ci",
+    "featured": 9,
+    "added": "2026-12-23",
+    "addedAt": "2026-12-23T18:04:39.518Z",
+    "requirements": [
+      "Docker",
+      "NixOS"
+    ],
+    "supportedAgents": [],
+    "install": [
+      {
+        "title": "스탠드얼론 실행",
+        "command": "docker run -d -p 8080:8080 wavelens/gradient",
+        "note": "컨테이너 환경에서 테스트 인스턴스를 실행합니다."
+      }
+    ],
+    "usageSteps": [
+      "NixOS 모듈 또는 Docker 컨테이너를 사용하여 서버와 워커를 설정합니다.",
+      "GitHub 또는 Gitea 등의 Git 호스팅 서비스를 연동합니다.",
+      "Nix 플래크 기반의 빌드 파이프라인을 구성하고 실행합니다."
+    ],
+    "examplePrompt": "",
+    "usageNote": "Nix 및 NixOS 환경에 특화되어 있습니다.",
+    "stars": 359,
+    "forks": 19,
+    "starsUpdatedAt": "2026-12-23"
+  },
+  {
     "id": "officelab",
     "name": "OfficeLab",
     "github": "https://github.com/dream-num/officelab",
